@@ -185,9 +185,9 @@ section{padding:clamp(96px,13vw,168px) 0;position:relative}
 
 /* algos */
 .algo{display:grid;grid-template-columns:1fr minmax(320px,460px);gap:clamp(36px,5vw,72px);align-items:start}
-.algo .row{grid-template-columns:48px 1fr auto 44px;padding:26px 6px}
-.algo .row h3{font-size:clamp(21px,2vw,26px)}
-.algo .row .go{width:44px;height:44px}
+.algo .row,.toolcols .row{grid-template-columns:48px 1fr auto 44px;padding:26px 6px}
+.algo .row h3,.toolcols .row h3{font-size:clamp(21px,2vw,26px)}
+.algo .row .go,.toolcols .row .go{width:44px;height:44px}
 .pilltag{font:400 10.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:7px 11px;border-radius:999px;border:1px solid var(--line2);color:var(--mute);white-space:nowrap}
 .pilltag.g{border-color:rgba(198,244,50,.5);color:var(--gold)}
 .pilltag.r{border-color:rgba(226,103,94,.45);color:var(--down)}
@@ -198,6 +198,30 @@ section{padding:clamp(96px,13vw,168px) 0;position:relative}
 .live img{width:100%;height:auto;display:block;aspect-ratio:400/250}
 .live p{font-size:13px;margin-top:14px;line-height:1.5}
 .live .btn{margin-top:18px;width:100%;justify-content:space-between}
+
+/* free algo */
+.badge{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;padding:5px 14px 5px 5px;border-radius:999px;border:1px solid var(--line2);background:rgba(11,11,12,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:13.5px;color:var(--mute);text-decoration:none;transition:border-color .25s}
+.badge b{background:var(--gold);color:#0B0B0C;font:600 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-radius:999px}
+.badge:hover{border-color:var(--gold);color:var(--ink)}
+.freealgo .card{border:1px solid var(--line2);border-radius:32px;background:radial-gradient(700px circle at 85% 0%,rgba(198,244,50,.09),transparent 60%),var(--bg2);padding:clamp(28px,4vw,56px)}
+.zeros{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:8px 0 40px}
+.zeros div{padding:28px 24px 26px 0}
+.zeros div+div{padding-left:28px;border-left:1px solid var(--line)}
+.zeros b{display:block;font:400 clamp(52px,6.4vw,96px)/.9 var(--serif);letter-spacing:-.02em;color:var(--gold)}
+.zeros span{display:block;margin-top:12px;font:400 11px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+.hsteps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:hs;margin-bottom:36px}
+.hsteps li{counter-increment:hs;padding-top:18px;border-top:1px solid var(--line2)}
+.hsteps li::before{content:"0" counter(hs);display:block;font:400 12px/1 var(--mono);letter-spacing:.12em;color:var(--gold);margin-bottom:14px}
+.hsteps b{display:block;font-size:19px;font-weight:500;letter-spacing:-.02em;margin-bottom:6px}
+.hsteps p{font-size:15px;line-height:1.55}
+.fcta{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.fcta button.btn{cursor:pointer;font:500 14.5px/1 var(--sans)}
+.toolcols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.colh{display:block;margin-bottom:16px}
+.toolfoot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+.toolfoot p{font-size:15px;max-width:34rem}
+@media (max-width:820px){.zeros{grid-template-columns:1fr}.zeros div,.zeros div+div{padding:22px 0;border-left:0}.zeros div+div{border-top:1px solid var(--line)}.hsteps{grid-template-columns:1fr}}
+@media (max-width:640px){.fcta .btn{flex:1 1 100%;justify-content:space-between}.badge{font-size:12.5px}}
 
 /* manifesto */
 .manifesto{padding:clamp(96px,12vw,160px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -331,7 +355,7 @@ body.lock{overflow:hidden}
  .links{display:none}
  .burger{display:grid}
  .hcopy{grid-template-columns:1fr;gap:26px}
- .about,.algo,.faqgrid{grid-template-columns:1fr}
+ .about,.algo,.faqgrid,.toolcols{grid-template-columns:1fr}
  .shead{grid-template-columns:1fr;gap:18px}
  .vgrid{grid-template-columns:1fr 1fr}
  .live{position:relative;top:0}
@@ -350,14 +374,14 @@ body.lock{overflow:hidden}
  .vgrid{grid-template-columns:1fr}
  .row{gap:14px;padding:26px 4px}
  .row:hover{padding-left:4px}
- .algo .row{grid-template-columns:32px 1fr 44px}
- .algo .row .pilltag{grid-column:2;grid-row:2;justify-self:start}
+ .algo .row,.toolcols .row{grid-template-columns:32px 1fr 44px}
+ .algo .row .pilltag,.toolcols .row .pilltag{grid-column:2;grid-row:2;justify-self:start}
  .facts{grid-template-columns:repeat(3,1fr);gap:18px}
  .fab span{display:none}.fab{padding:0 6px}
  .pd-card{padding:38px 22px 26px}
  .ctag{font-size:10px;padding:5px 8px}
  .eyebrow,.ztag{display:none}
- .chartwrap{bottom:420px}
+ .chartwrap{bottom:470px}
 }
 @media (max-height:760px) and (min-width:1001px){h1{font-size:clamp(46px,7vw,100px)}}
 @media (prefers-reduced-motion:reduce){
@@ -374,20 +398,20 @@ body.lock{overflow:hidden}
 <nav id="nav"><div class="wrap">
   <a class="brand in-1" href="#top">Rushi Trades<i>.</i></a>
   <div class="links in-1">
-    <a href="#indicators">Indicators</a>
-    <a href="#algos">Algos</a>
+    <a href="#free-algo">Free algo</a>
+    <a href="#tools">Tools</a>
     <a href="#reviews">Reviews</a>
     <a href="#faq">FAQ</a>
     <a href="#masterclass">Masterclass</a>
     <a href="https://t.me/rushitradess" target="_blank" rel="noopener">Telegram</a>
   </div>
   <div class="navr in-1">
-    <a class="btn plain navcta" href="https://superprofile.bio/vp/rushitrades" target="_blank" rel="noopener">Get access</a>
+    <a class="btn plain navcta" href="https://forms.gle/aYCPpiXSLwxcCtxc7" target="_blank" rel="noopener">Get the free algo</a>
     <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   </div>
 </div></nav>
 <div class="mmenu" id="mmenu">
-  <a href="#indicators">Indicators</a><a href="#algos">Algos</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#masterclass">Masterclass</a><a href="https://superprofile.bio/vp/rushitrades" target="_blank" rel="noopener">Get access</a>
+  <a href="#free-algo">Free algo</a><a href="#tools">Tools</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#masterclass">Masterclass</a><a href="https://forms.gle/aYCPpiXSLwxcCtxc7" target="_blank" rel="noopener">Get the free algo</a>
 </div>
 
 <header class="hero" id="top">
@@ -400,13 +424,13 @@ body.lock{overflow:hidden}
 
   <div class="hcopy">
     <div>
-      <div class="eyebrow label in-2">Indicators &amp; algos for <b>XAUUSD</b> and indices</div>
+      <a class="badge in-2" href="#free-algo"><b>Free</b>Hedge Algo · no VPS, no fees, no profit share</a>
       <h1><span class="ln"><span>Wait for the zone.</span></span><span class="ln"><span>Then take the <em class="s">trade.</em></span></span></h1>
     </div>
     <div class="hside">
-      <p class="in-3">Algorithmic execution and custom supply and demand indicators. Every setup comes with its entry, take profit and stop loss marked on your chart.</p>
+      <p class="in-3">Start with the free Hedge Algo: copy its trades into your own account at no cost. Then explore indicators and algos built for XAUUSD and index traders.</p>
       <div class="btns in-4">
-        <a class="btn" href="https://superprofile.bio/vp/rushitrades" target="_blank" rel="noopener">Access the tools <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+        <a class="btn" href="https://forms.gle/aYCPpiXSLwxcCtxc7" target="_blank" rel="noopener">Get the free algo <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
         <a class="btn ghost" href="https://t.me/rushitradess" target="_blank" rel="noopener">Join the community</a>
       </div>
     </div>
@@ -418,6 +442,29 @@ body.lock{overflow:hidden}
   </div>
 </header>
 
+<section id="free-algo" class="freealgo"><div class="wrap"><div class="card">
+  <div class="shead">
+    <div><span class="label rv">[ 01 ] <b>Free algo</b> · Copy trading</span>
+    <h2 class="rv">Hedge Algo.<br><span class="s">Free for everyone.</span></h2></div>
+    <p class="rv">My main algo. It takes hedge trades based on reversal and institutional strategies, and you copy them straight into your own trading account.</p>
+  </div>
+  <div class="zeros rv">
+    <div><b>₹0</b><span>Upfront cost</span></div>
+    <div><b>0%</b><span>Profit sharing</span></div>
+    <div><b>No VPS</b><span>Nothing to install</span></div>
+  </div>
+  <ol class="hsteps rv">
+    <li><b>Register</b><p>Fill in the free registration form.</p></li>
+    <li><b>Open your account</b><p>Open a trading account under my referral link and make your deposit.</p></li>
+    <li><b>Start copy trading</b><p>The Hedge Algo's trades copy into your account automatically.</p></li>
+  </ol>
+  <div class="fcta rv">
+    <a class="btn" href="https://forms.gle/aYCPpiXSLwxcCtxc7" target="_blank" rel="noopener">Register for the free algo <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+    <button class="btn ghost" type="button" data-p="hedge">How it works</button>
+  </div>
+  <p class="rnote">Copy trading copies losses as well as profits. Only deposit money you can afford to lose.</p>
+</div></div></section>
+
 <section id="about"><div class="wrap about">
   <figure class="portrait rv">
     <span class="xau" aria-hidden="true">XAU</span>
@@ -425,7 +472,7 @@ body.lock{overflow:hidden}
     <figcaption><span class="sdot"></span>Full-time trader</figcaption>
   </figure>
   <div>
-    <span class="label rv">[ 01 ] <b>The trader</b></span>
+    <span class="label rv">[ 02 ] <b>The trader</b></span>
     <h2 class="rv">Built for my own<br><span class="s">trading first.</span></h2>
     <p class="body rv">I'm Rushi. I started with options selling on Nifty, Bank Nifty and Sensex, and for the last two years I've traded full-time, mainly <b>XAUUSD</b>. Every indicator and algo here exists because I needed it for my own trading first.</p>
     <div class="facts rv">
@@ -436,67 +483,14 @@ body.lock{overflow:hidden}
   </div>
 </div></section>
 
-<section id="indicators" style="padding-top:0"><div class="wrap">
-  <div class="shead">
-    <div><span class="label rv">[ 02 ] <b>Indicators</b> · TradingView</span>
-    <h2 class="rv">Three tools.<br><span class="s">One chart.</span></h2></div>
-    <p class="rv">TradingView indicators that put entries, targets and key zones directly on your chart.</p>
-  </div>
-  <div class="rows">
-    <article class="row rv" data-p="alpha" role="button" tabindex="0" aria-label="Elite Alpha Indicator: view details">
-      <span class="n">01</span>
-      <h3>Elite Alpha Indicator<small>New release</small></h3>
-      <p>An opportunity-based system that provides non-repaint entry limits in advance, paired with real-time alerts.</p>
-      <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
-    </article>
-    <article class="row rv" data-p="signal" role="button" tabindex="0" aria-label="Elite Signal Indicator: view details">
-      <span class="n">02</span>
-      <h3>Elite Signal Indicator<small>Signals with TP and SL</small></h3>
-      <p>Built natively on Pine Script v5. It filters market noise and plots buy and sell setups with take profit and stop loss on the chart.</p>
-      <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
-    </article>
-    <article class="row rv" data-p="zones" role="button" tabindex="0" aria-label="Institutional Zones Mapper: view details">
-      <span class="n">03</span>
-      <h3>Institutional Zones Mapper<small>Free to use</small></h3>
-      <p>Automatically maps supply, demand and key liquidity levels on your charts so you can plan around the areas that matter.</p>
-      <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
-    </article>
-  </div>
-</div></section>
-
-<section id="algos" style="padding-top:0"><div class="wrap">
-  <div class="shead">
-    <div><span class="label rv">[ 03 ] <b>Algos</b> · MetaTrader 5</span>
-    <h2 class="rv">Rules execute.<br><span class="s">Emotions don't.</span></h2></div>
-    <p class="rv">Rule-based bots that execute without emotion. Performance is tracked publicly on Myfxbook.</p>
-  </div>
-  <div class="algo">
-    <div class="rows">
-      <div class="row rv" data-p="botliq" role="button" tabindex="0" aria-label="Elite Liquidity Bot: view details"><span class="n">A1</span><h3>Elite Liquidity Bot<small>Gold + Bitcoin</small></h3><span class="pilltag g" id="liqpill">Launching soon</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
-      <div class="row rv" data-p="botalpha" role="button" tabindex="0" aria-label="Elite Alpha Bot: view details"><span class="n">A2</span><h3>Elite Alpha Bot</h3><span class="pilltag g">Flagship</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
-      <div class="row rv" data-p="botgrid" role="button" tabindex="0" aria-label="Elite Grid Bot: view details"><span class="n">A3</span><h3>Elite Grid Bot</h3><span class="pilltag">Major bot</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
-      <div class="row rv" data-p="botnano" role="button" tabindex="0" aria-label="Elite Nano Grid Bot: view details"><span class="n">A4</span><h3>Elite Nano Grid Bot</h3><span class="pilltag">Lighter grid</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
-      <div class="row rv" data-p="bothft" role="button" tabindex="0" aria-label="Elite HFT Grid Bot: view details"><span class="n">A5</span><h3>Elite HFT Grid Bot</h3><span class="pilltag r">High risk</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
-      <p class="rnote" style="margin-top:18px">Tap any bot to see its details.</p>
-    </div>
-    <aside class="live rv">
-      <div class="lh"><span><span class="sdot"></span>Live performance</span><span>Myfxbook</span></div>
-      <a class="w" href="https://www.myfxbook.com/members/elitetrader09/rushi-trades-elite/12324500" target="_blank" rel="noopener">
-        <img alt="Myfxbook performance widget for Rushi Trades" width="400" height="250" loading="lazy" src="https://widgets.mfbcdn.net/custom-widget?id=12324500&width=400&height=250&bart=0&linet=0&symbol=XAUUSD&magic=-1&title=RushiTrades(Elite)&titles=12&bgColor=141416&gridColor=2a2a2e&lineColor=c6f432&barColor=5c7a00&bar1Color=5c7a00&fontColor=a3a3a0&chartbgc=141416&equityColor=c6f432"/>
-      </a>
-      <p>Tracked on Myfxbook. Click the chart to see the full record. Past performance does not guarantee future results.</p>
-    </aside>
-  </div>
-</div></section>
-
 <div class="manifesto"><div class="wrap">
-  <span class="label">[ 04 ] <b>The rule</b></span>
+  <span class="label">[ 03 ] <b>The rule</b></span>
   <p class="big" id="manifesto">If there's no setup, there's no trade. Most losses come from trades nobody planned. Everything here is built to make you wait, then act with a defined entry, a target and a stop.</p>
 </div></div>
 
 <section id="videos"><div class="wrap">
   <div class="shead">
-    <div><span class="label rv">[ 05 ] <b>Watch first</b> · YouTube</span>
+    <div><span class="label rv">[ 04 ] <b>Watch first</b> · YouTube</span>
     <h2 class="rv">See it <span class="s">in action.</span></h2></div>
     <p class="rv">Watch real walkthroughs on my YouTube channel before you decide.</p>
   </div>
@@ -519,7 +513,7 @@ body.lock{overflow:hidden}
 
 <div class="wrap" style="max-width:1400px;padding:0 clamp(8px,1.4vw,20px)"><section id="reviews" class="paper"><div class="wrap">
   <div class="shead">
-    <div><span class="label rv">[ 06 ] <b>Members</b></span>
+    <div><span class="label rv">[ 05 ] <b>Members</b></span>
     <h2 class="rv">What traders <span class="s">say.</span></h2>
     <p class="rv" style="max-width:520px">Real messages from members, with names withheld.</p></div>
     <div class="ctl rv" style="justify-self:end"><button type="button" id="prev" aria-label="Previous review"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 8H3M7 4L3 8l4 4"/></svg></button><button type="button" id="next" aria-label="Next review"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
@@ -534,12 +528,42 @@ body.lock{overflow:hidden}
     <figure class="quote"><blockquote class="q">I’m clearing a funded account with your Elite, 5% up in 2 phases. Best if you know risk management.</blockquote><figcaption class="who"><b>Funded-account trader</b>Elite Signal user</figcaption></figure>
     <figure class="quote"><blockquote class="q">Best investment ever for me.</blockquote><figcaption class="who"><b>Elite Signal member</b>Telegram community</figcaption></figure>
   </div>
-  <div class="verify rv">
-    <div><b><span class="sdot"></span>Results you can verify</b><p>Don’t take my word for it. The algo’s live trading record is public on Myfxbook, so you can check the history yourself.</p></div>
-    <a class="btn" href="https://www.myfxbook.com/members/elitetrader09/rushi-trades-elite/12324500" target="_blank" rel="noopener">View on Myfxbook <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
-  </div>
   <p class="rnote">Messages shared by members on Telegram and WhatsApp, shortened and in some cases translated from Hinglish. See the testimonials and results disclaimer at the bottom of this page.</p>
 </div></section></div>
+
+<section id="tools"><div class="wrap">
+  <div class="shead">
+    <div><span class="label rv">[ 06 ] <b>Tools</b> · Indicators &amp; algos</span>
+    <h2 class="rv">Everything else,<br><span class="s">in one place.</span></h2></div>
+    <p class="rv">The free Hedge Algo and Zones Mapper, plus the Elite range of paid TradingView indicators and MT5 algos. Tap any tool for details.</p>
+  </div>
+  <div class="toolcols">
+    <div>
+      <span class="label colh rv">Indicators · TradingView</span>
+      <div class="rows">
+      <div class="row rv" data-p="scalp" role="button" tabindex="0" aria-label="Elite Liquidity Scalping: view details"><span class="n">I1</span><h3>Elite Liquidity Scalping<small>Used on YouTube Live</small></h3><span class="pilltag g">New</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="alpha" role="button" tabindex="0" aria-label="Elite Alpha Indicator: view details"><span class="n">I2</span><h3>Elite Alpha Indicator<small>Entry limits + alerts</small></h3><span class="pilltag">Elite</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="signal" role="button" tabindex="0" aria-label="Elite Signal Indicator: view details"><span class="n">I3</span><h3>Elite Signal Indicator<small>Signals with TP and SL</small></h3><span class="pilltag">Elite</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="zones" role="button" tabindex="0" aria-label="Institutional Zones Mapper: view details"><span class="n">I4</span><h3>Institutional Zones Mapper<small>Supply &amp; demand zones</small></h3><span class="pilltag g">Free</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      </div>
+    </div>
+    <div>
+      <span class="label colh rv">Algos · Copy trading &amp; MT5</span>
+      <div class="rows">
+      <div class="row rv" data-p="hedge" role="button" tabindex="0" aria-label="Hedge Algo: view details"><span class="n">A1</span><h3>Hedge Algo<small>Main algo · copy trading</small></h3><span class="pilltag g">Free</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="botliq" role="button" tabindex="0" aria-label="Elite Liquidity Bot: view details"><span class="n">A2</span><h3>Elite Liquidity Bot<small>Gold + Bitcoin</small></h3><span class="pilltag" id="liqpill">Launching soon</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="botalpha" role="button" tabindex="0" aria-label="Elite Alpha Bot: view details"><span class="n">A3</span><h3>Elite Alpha Bot<small>About 1 to 2 trades a day</small></h3><span class="pilltag">Elite</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="botgrid" role="button" tabindex="0" aria-label="Elite Grid Bot: view details"><span class="n">A4</span><h3>Elite Grid Bot<small>One-direction averaging</small></h3><span class="pilltag">Elite</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="botnano" role="button" tabindex="0" aria-label="Elite Nano Grid Bot: view details"><span class="n">A5</span><h3>Elite Nano Grid Bot<small>Lighter grid</small></h3><span class="pilltag">Elite</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="bothft" role="button" tabindex="0" aria-label="Elite HFT Grid Bot: view details"><span class="n">A6</span><h3>Elite HFT Grid Bot<small>High-frequency grid</small></h3><span class="pilltag r">High risk</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      </div>
+    </div>
+  </div>
+  <div class="toolfoot rv">
+    <p>Every Elite indicator and algo comes in one all-in-one bundle.</p>
+    <a class="btn ghost" href="https://superprofile.bio/vp/rushitrades" target="_blank" rel="noopener">See the Elite bundle</a>
+  </div>
+</div></section>
 
 <section id="faq"><div class="wrap faqgrid">
   <div>
@@ -553,20 +577,21 @@ body.lock{overflow:hidden}
   </div>
   <div class="rv">
     <div class="faq" id="p-ind">
-      <details><summary>What do your indicators do?</summary><p class="a">Elite Signal plots buy and sell setups on your TradingView chart with take profit and stop loss already marked. Institutional Zones is free and maps supply, demand and key reversal zones. Elite Alpha adds non-repaint entry limits in advance, with real-time alerts.</p></details>
+      <details><summary>What do your indicators do?</summary><p class="a">Elite Signal plots buy and sell setups on your TradingView chart with take profit and stop loss already marked. Institutional Zones is free and maps supply, demand and key reversal zones. Elite Alpha adds non-repaint entry limits in advance, with real-time alerts. Elite Liquidity Scalping is the indicator I use for live trading on YouTube.</p></details>
       <details><summary>Which markets and timeframes can I use them on?</summary><p class="a">They are built for XAUUSD and index traders. Members also use Elite Signal on NIFTY, midcap futures and forex, often on the 1-minute and 5-minute charts. Test on the market and timeframe you plan to trade before using real money.</p></details>
       <details><summary>Does it guarantee profit?</summary><p class="a">No indicator can. It shows setups and defines your risk, but results still depend on your position size, discipline and risk management. Losing trades are a normal part of trading.</p></details>
       <details><summary>I have a job. Can I use it without watching charts all day?</summary><p class="a">Many members do. The idea is to wait for a signal, check the setup, place your SL and TP, and step away. Ask on Telegram how to set up alerts for the indicator you use.</p></details>
       <details><summary>Do I need a paid TradingView plan?</summary><p class="a">The indicators run on TradingView. A free account limits how many indicators you can put on one chart, so check TradingView’s current plan limits for your setup.</p></details>
-      <details><summary>How do I get access?</summary><p class="a">Use the “Access institutional tools” button at the top of this page. Institutional Zones is free. If you have any trouble with payment or access, message me on Telegram or email support@rushitrades.com.</p></details>
+      <details><summary>How do I get access?</summary><p class="a">Use the “See the Elite bundle” button in the Tools section. Institutional Zones is free. If you have any trouble with payment or access, message me on Telegram or email support@rushitrades.com.</p></details>
       <details><summary>Can I use it on a funded or prop firm account?</summary><p class="a">Some members do. Read your prop firm’s rules first, and size each trade so a single loss can’t break the daily or total drawdown limit.</p></details>
     </div>
     <div class="faq" id="p-algo" hidden>
-      <details><summary>What are your algos?</summary><p class="a">Five MT5 expert advisors. Elite Alpha Bot (the flagship), Elite Grid Bot, Elite Nano Grid Bot and Elite HFT Grid Bot trade gold (XAUUSD) only. Elite Liquidity Bot, launching soon, is built for gold first and can also trade Bitcoin. Tap any bot in the Algos section for its details.</p></details>
+      <details><summary>Is the Hedge Algo really free?</summary><p class="a">Yes. You open a trading account through my referral link, make your deposit, and copy the Hedge Algo's trades. There's no upfront fee, no profit sharing and no VPS to rent. <a href="https://forms.gle/aYCPpiXSLwxcCtxc7" target="_blank" rel="noopener" style="color:var(--gold)">Register with the free form</a> to get started.</p></details>
+      <details><summary>How does the Hedge Algo trade?</summary><p class="a">It takes hedge trades based on reversal and institutional strategies. Like any algo it has losing trades and drawdowns, and copy trading copies those into your account too.</p></details>
+      <details><summary>What are your paid algos?</summary><p class="a">Five MT5 expert advisors. Elite Alpha Bot (the flagship), Elite Grid Bot, Elite Nano Grid Bot and Elite HFT Grid Bot trade gold (XAUUSD) only. Elite Liquidity Bot, launching soon, is built for gold first and can also trade Bitcoin. Tap any bot in the Tools section for its details.</p></details>
       <details><summary>How is Elite Alpha Bot different from the grid bots?</summary><p class="a">Elite Alpha Bot trades session liquidity and places only about 1 to 2 trades a day, each with a strict stop loss and target. It uses limit orders you can see in advance on MT5, and you set your risk percentage. The grid bots average into positions, which can mean larger floating losses when price moves against them.</p></details>
-      <details><summary>Is the performance real?</summary><p class="a">The live widget in the Algos section comes from my Myfxbook account. Click it to see the full record. Past performance does not guarantee future results.</p></details>
       <details><summary>Will it make money every month?</summary><p class="a">No. Algos go through drawdowns and results vary from month to month. Judge it over a longer period, not a few days, and only with risk you can afford.</p></details>
-      <details><summary>Do I need to keep my computer on?</summary><p class="a">MT5 bots only trade while MT5 is running. Most users run them on a VPS so trading continues when their own computer is off.</p></details>
+      <details><summary>Do I need to keep my computer on?</summary><p class="a">Not for the free Hedge Algo: it runs through copy trading. The paid MT5 bots only trade while MT5 is running, so most users run them on a VPS.</p></details>
       <details><summary>Can I run it on a prop firm account?</summary><p class="a">Elite Liquidity Bot, Elite Alpha Bot, Elite Grid Bot and Elite Nano Grid Bot can be used on prop firm accounts. Elite HFT Grid Bot is not meant for prop firms. Rules differ between firms, so read yours before running any bot.</p></details>
       <details><summary>I live in India. Can I trade forex or gold CFDs?</summary><p class="a">Rules for residents of India under RBI and FEMA are strict. This is not legal advice. Read the FEMA disclaimer in the footer and check with a qualified professional before trading on any offshore platform.</p></details>
     </div>
@@ -578,6 +603,7 @@ body.lock{overflow:hidden}
   <h2 class="big rv">90 days.<br><span class="s">Free.</span></h2>
   <p class="rv">Learn market structure, position sizing and order flow. The full 90-day curriculum is free on my YouTube channel.</p>
   <div class="btns rv">
+    <a class="btn ghost" href="#free-algo">Get the free algo too</a>
     <a class="btn" href="https://www.youtube.com/@rushitrades" target="_blank" rel="noopener">Watch on YouTube <span class="ar"><svg class="yt" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></a>
   </div>
 </div></section>
@@ -736,9 +762,24 @@ document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
 const BUY='https://superprofile.bio/vp/rushitrades';
 // Elite Liquidity Bot: set to true on launch day. The pill becomes New and the button goes to the bundle link.
 const LIQ_LIVE=false;
+const FORM='https://forms.gle/aYCPpiXSLwxcCtxc7';
 const RISK='No product removes risk. ';
 const DISC='No profit is guaranteed. Leverage is used in currency and gold trading, past performance cannot guarantee future results, and your capital can be at risk';
 const PD={
+hedge:{tag:'Free · Copy trading',title:'Hedge Algo',link:FORM,cta:'Register for free',
+ sum:'My main algo, free for everyone. It takes hedge trades based on reversal and institutional strategies. You open an account through my referral link, deposit, and copy its trades.',
+ facts:[['Cost','Free'],['Profit share','None'],['VPS','Not needed'],['Strategy','Reversal + institutional']],
+ gets:['No upfront fee and no profit sharing','No VPS and nothing to install: trades copy into your account','Hedge trades based on reversal and institutional strategies','Open to everyone'],
+ steps:['Register with the free form','Open an account under my referral link and deposit','Start copy trading: the algo’s trades copy into your account'],
+ best:'Anyone who wants to try algo trading without paying for software, a VPS or profit sharing.',
+ note:'It is free because you open your trading account through my referral link. Copy trading copies losses as well as profits. '+DISC+'.'},
+scalp:{tag:'New · TradingView indicator',title:'Elite Liquidity Scalping Indicator',bundle:1,
+ sum:'A liquidity-based scalping indicator, and the one I use for live trading on YouTube, so you can watch it on real charts before you decide.',
+ facts:[['Platform','TradingView'],['Style','Liquidity scalping'],['See it','On YouTube Live'],['Included','In the bundle']],
+ gets:['Liquidity-based scalping setups on your chart','The same indicator I trade with on YouTube Live','Built for fast, intraday decisions','Included in the all-in-one bundle'],
+ steps:['Add it to your TradingView chart','Wait for a liquidity setup to form','Check the context, size your risk and take the trade'],
+ best:'Active intraday traders who want to scalp around liquidity and can watch the chart.',
+ note:RISK+'Scalping is fast, and spreads and slippage matter more on short timeframes.'},
 alpha:{tag:'New release · TradingView indicator',title:'Elite Alpha Indicator',bundle:1,
  sum:'An institutional opportunity-based system that gives you non-repaint entry limits in advance, so you can plan the trade before price gets there.',
  facts:[['Platform','TradingView'],['Gives you','Entry limits + alerts'],['Included','In the bundle']],
