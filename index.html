@@ -2,404 +2,35 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Rushi Trades | Institutional Trading Systems</title>
-<meta name="description" content="Trading indicators and algos for XAUUSD and index traders, built by full-time trader Rushi.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rushi Trades | Gold (XAUUSD) indicators, algos and free tools</title>
+<meta name="description" content="Free Hedge Algo, TradingView indicators and MT5 algos for XAUUSD and index traders, plus a free gold lot size calculator. Built by full-time trader Rushi.">
 <link rel="canonical" href="https://rushitrades.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#0B0B0C">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rushi Trades">
-<meta property="og:title" content="Rushi Trades | Data-driven trading systems">
-<meta property="og:description" content="TradingView indicators and MT5 algos for XAUUSD and index traders. Entries, take profit and stop loss marked right on your chart.">
+<meta property="og:title" content="Rushi Trades | Gold (XAUUSD) indicators, algos and free tools">
+<meta property="og:description" content="Free Hedge Algo, TradingView indicators and MT5 algos for XAUUSD and index traders, plus a free gold lot size calculator. Built by full-time trader Rushi.">
 <meta property="og:url" content="https://rushitrades.com/">
-<meta property="og:image" content="https://rushitrades.com/og-image.png?v=2">
+<meta property="og:image" content="https://rushitrades.com/og-image.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Rushi Trades | Data-driven trading systems">
-<meta name="twitter:description" content="TradingView indicators and MT5 algos for XAUUSD and index traders.">
-<meta name="twitter:image" content="https://rushitrades.com/og-image.png?v=2">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Rushi Trades","url":"https://rushitrades.com/","sameAs":["https://www.youtube.com/@rushitrades","https://t.me/rushitradess"]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Rushi Trades", "url": "https://rushitrades.com/", "logo": "https://rushitrades.com/apple-touch-icon.png", "sameAs": ["https://www.youtube.com/@rushitrades", "https://t.me/rushitradess"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What do your indicators do?", "acceptedAnswer": {"@type": "Answer", "text": "Elite Signal plots buy and sell setups on your TradingView chart with take profit and stop loss already marked. Institutional Zones is free and maps supply, demand and key reversal zones. Elite Alpha adds non-repaint entry limits in advance, with real-time alerts. Elite Liquidity Scalping is the indicator I use for live trading on YouTube."}}, {"@type": "Question", "name": "Which markets and timeframes can I use them on?", "acceptedAnswer": {"@type": "Answer", "text": "They are built for XAUUSD and index traders. Members also use Elite Signal on NIFTY, midcap futures and forex, often on the 1-minute and 5-minute charts. Test on the market and timeframe you plan to trade before using real money."}}, {"@type": "Question", "name": "Does it guarantee profit?", "acceptedAnswer": {"@type": "Answer", "text": "No indicator can. It shows setups and defines your risk, but results still depend on your position size, discipline and risk management. Losing trades are a normal part of trading."}}, {"@type": "Question", "name": "I have a job. Can I use it without watching charts all day?", "acceptedAnswer": {"@type": "Answer", "text": "Many members do. The idea is to wait for a signal, check the setup, place your SL and TP, and step away. Ask on Telegram how to set up alerts for the indicator you use."}}, {"@type": "Question", "name": "Do I need a paid TradingView plan?", "acceptedAnswer": {"@type": "Answer", "text": "The indicators run on TradingView. A free account limits how many indicators you can put on one chart, so check TradingView’s current plan limits for your setup."}}, {"@type": "Question", "name": "How do I get access?", "acceptedAnswer": {"@type": "Answer", "text": "Use the “See the Elite bundle” button in the Tools section. Institutional Zones is free. If you have any trouble with payment or access, message me on Telegram or email support@rushitrades.com."}}, {"@type": "Question", "name": "Can I use it on a funded or prop firm account?", "acceptedAnswer": {"@type": "Answer", "text": "Some members do. Read your prop firm’s rules first, and size each trade so a single loss can’t break the daily or total drawdown limit."}}, {"@type": "Question", "name": "Is the Hedge Algo really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You open a trading account through my referral link, make your deposit, and copy the Hedge Algo's trades. There's no upfront fee, no profit sharing and no VPS to rent. Register with the free form to get started."}}, {"@type": "Question", "name": "How does the Hedge Algo trade?", "acceptedAnswer": {"@type": "Answer", "text": "It takes hedge trades based on reversal and institutional strategies. Like any algo it has losing trades and drawdowns, and copy trading copies those into your account too."}}, {"@type": "Question", "name": "What are your paid algos?", "acceptedAnswer": {"@type": "Answer", "text": "Five MT5 expert advisors. Elite Alpha Bot (the flagship), Elite Grid Bot, Elite Nano Grid Bot and Elite HFT Grid Bot trade gold (XAUUSD) only. Elite Liquidity Bot, launching soon, is built for gold first and can also trade Bitcoin. Tap any bot in the Tools section for its details."}}, {"@type": "Question", "name": "How is Elite Alpha Bot different from the grid bots?", "acceptedAnswer": {"@type": "Answer", "text": "Elite Alpha Bot trades session liquidity and places only about 1 to 2 trades a day, each with a strict stop loss and target. It uses limit orders you can see in advance on MT5, and you set your risk percentage. The grid bots average into positions, which can mean larger floating losses when price moves against them."}}, {"@type": "Question", "name": "Will it make money every month?", "acceptedAnswer": {"@type": "Answer", "text": "No. Algos go through drawdowns and results vary from month to month. Judge it over a longer period, not a few days, and only with risk you can afford."}}, {"@type": "Question", "name": "Do I need to keep my computer on?", "acceptedAnswer": {"@type": "Answer", "text": "Not for the free Hedge Algo: it runs through copy trading. The paid MT5 bots only trade while MT5 is running, so most users run them on a VPS."}}, {"@type": "Question", "name": "Can I run it on a prop firm account?", "acceptedAnswer": {"@type": "Answer", "text": "Elite Liquidity Bot, Elite Alpha Bot, Elite Grid Bot and Elite Nano Grid Bot can be used on prop firm accounts. Elite HFT Grid Bot is not meant for prop firms. Rules differ between firms, so read yours before running any bot."}}, {"@type": "Question", "name": "I live in India. Can I trade forex or gold CFDs?", "acceptedAnswer": {"@type": "Answer", "text": "Rules for residents of India under RBI and FEMA are strict. This is not legal advice. Read the FEMA disclaimer in the footer and check with a qualified professional before trading on any offshore platform."}}]}</script>
 <script>document.documentElement.classList.add('js')</script>
-<style>
-html,body{background:#0B0B0C}
-:root{
- --bg:#0B0B0C;--bg2:#141416;--bg3:#1B1B1E;
- --ink:#F5F5F2;--mute:rgba(245,245,242,.64);--faint:rgba(245,245,242,.4);--line:rgba(245,245,242,.12);--line2:rgba(245,245,242,.2);
- --gold:#C6F432;--goldsoft:rgba(198,244,50,.1);--up:#5DBB8E;--down:#E2675E;
- --paper:#F5F5F2;--paperink:#0B0B0C;--papermute:rgba(11,11,12,.62);--paperline:rgba(11,11,12,.13);
- --serif:"Instrument Serif",Georgia,serif;--sans:"Inter Tight",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
- --e-out:cubic-bezier(.16,1,.3,1);--e-io:cubic-bezier(.4,0,.2,1);
- --gut:clamp(20px,4vw,56px)
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;overflow-x:clip}
-body{color:var(--ink);font-family:var(--sans);font-weight:400;font-size:16px;line-height:1.6;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
-::selection{background:rgba(198,244,50,.32);color:var(--ink)}
-a{color:inherit}
-img{max-width:100%;height:auto}
-:focus-visible{outline:1.5px solid var(--gold);outline-offset:4px;border-radius:4px}
-.wrap{max-width:1240px;margin:0 auto;padding:0 var(--gut)}
-em.s,.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
-.label{font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);font-weight:400}
-.label b{color:var(--gold);font-weight:500}
-h2{font-size:clamp(36px,5.4vw,72px);font-weight:400;letter-spacing:-.04em;line-height:1;margin:18px 0 22px}
-h2 .s{color:var(--mute);letter-spacing:-.02em}
-h3{font-weight:500;letter-spacing:-.025em;line-height:1.15}
-p{color:var(--mute)}
-.lede{font-size:17px;max-width:30rem}
-
-/* grain */
-.grain{position:fixed;inset:-50%;width:200%;height:200%;pointer-events:none;z-index:60;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-
-/* buttons */
-.btn{--h:48px;display:inline-flex;align-items:center;gap:12px;height:var(--h);padding:0 8px 0 24px;border-radius:999px;font:500 14.5px/1 var(--sans);letter-spacing:-.005em;text-decoration:none;background:var(--gold);color:#0B0B0C;border:1px solid var(--gold);transition:background .25s var(--e-io),color .25s,border-color .25s,transform .2s}
-.btn .ar{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#0B0B0C;color:var(--gold);transition:transform .35s var(--e-out)}
-.btn .ar svg{width:14px;height:14px}
-.btn:hover .ar{transform:rotate(-45deg)}
-.btn:active{transform:scale(.97)}
-.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line2);padding:0 22px}
-.btn:not(.ghost):hover{box-shadow:0 0 0 4px rgba(198,244,50,.18)}
-.btn.ghost:hover{border-color:var(--ink)}
-.btn.plain{padding:0 22px}
-
-/* nav */
-nav{position:fixed;top:0;left:0;right:0;z-index:40;transition:background .4s var(--e-io),border-color .4s;border-bottom:1px solid transparent}
-nav.scrolled{background:rgba(11,11,12,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;max-width:none}
-.brand{font:500 19px/1 var(--sans);letter-spacing:-.04em;text-decoration:none;display:inline-flex;align-items:baseline;gap:1px}
-.brand i{color:var(--gold);font-style:normal}
-.links{display:flex;gap:30px;font-size:13.5px}
-.links a{text-decoration:none;color:var(--mute);position:relative;transition:color .2s}
-.links a::after{content:"";position:absolute;left:0;bottom:-5px;height:1px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--e-out)}
-.links a:hover{color:var(--ink)}
-.links a:hover::after{transform:scaleX(1)}
-.navr{display:flex;align-items:center;gap:14px}
-.navcta{height:38px;padding:0 18px;font-size:13.5px}
-.burger{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);background:transparent;color:var(--ink);cursor:pointer;place-items:center}
-.burger span{display:block;width:16px;height:1.5px;background:currentColor;margin:2.5px auto;transition:transform .3s var(--e-out)}
-nav.open .burger span:first-child{transform:translateY(2px) rotate(45deg)}
-nav.open .burger span:last-child{transform:translateY(-2px) rotate(-45deg)}
-.mmenu{position:fixed;inset:0;z-index:39;background:var(--bg);display:flex;flex-direction:column;justify-content:center;padding:0 var(--gut);gap:6px;opacity:0;visibility:hidden;transition:opacity .35s var(--e-io),visibility .35s}
-.mmenu a{font-size:40px;letter-spacing:-.04em;text-decoration:none;line-height:1.25}
-.mmenu a:nth-child(even){font-family:var(--serif);font-style:italic;letter-spacing:-.01em;color:var(--mute)}
-nav.open+.mmenu{opacity:1;visibility:visible}
-
-/* hero */
-.hero{position:relative;height:100vh;height:100dvh;min-height:640px;max-height:1100px;display:flex;flex-direction:column;overflow:hidden}
-.chartwrap{position:absolute;left:0;right:0;top:84px;bottom:clamp(250px,35vh,330px);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%),linear-gradient(0deg,transparent 0,#000 18%);mask-image:linear-gradient(90deg,transparent 0,#000 30%);}
-.chartwrap svg{width:100%;height:100%;display:block;overflow:visible}
-.cgrid line{stroke:var(--line);stroke-width:1;vector-effect:non-scaling-stroke}
-.cd{opacity:0;transform-box:fill-box;transform-origin:50% 100%;animation:cdin .5s var(--e-out) forwards}
-.cd line{stroke-width:1.2;vector-effect:non-scaling-stroke}
-.cd.u rect{fill:var(--ink)} .cd.u line{stroke:var(--ink)}
-.cd.d rect{fill:var(--bg);stroke:rgba(245,245,242,.5);stroke-width:1.2;vector-effect:non-scaling-stroke} .cd.d line{stroke:rgba(245,245,242,.5)}
-.cd.hl rect{fill:var(--gold);stroke:var(--gold)} .cd.hl line{stroke:var(--gold)}
-@keyframes cdin{from{opacity:0;transform:scaleY(.2)}to{opacity:1;transform:none}}
-.zone{fill:var(--goldsoft);stroke:rgba(198,244,50,.55);stroke-width:1;vector-effect:non-scaling-stroke;opacity:0;animation:fade .7s ease forwards}
-.lvl{stroke-width:1.2;stroke-dasharray:5 6;vector-effect:non-scaling-stroke;opacity:0;animation:fade .6s ease forwards}
-.lvl.tp{stroke:var(--up)} .lvl.en{stroke:var(--gold)} .lvl.sl{stroke:var(--down)}
-.ldot{fill:var(--gold);opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.34,1.56,.64,1) forwards}
-.ring{fill:none;stroke:var(--gold);stroke-width:1;vector-effect:non-scaling-stroke;opacity:0;transform-box:fill-box;transform-origin:center;animation:ringout 1.6s var(--e-out) forwards}
-@keyframes fade{to{opacity:1}}
-@keyframes pop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:scale(1)}}
-@keyframes ringout{0%{opacity:.9;transform:scale(.4)}100%{opacity:0;transform:scale(3.2)}}
-.tags{position:absolute;inset:0;pointer-events:none}
-.ctag{position:absolute;right:var(--gut);transform:translateY(-50%);font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-radius:6px;background:var(--bg);border:1px solid currentColor;opacity:0;animation:fade .6s ease forwards}
-.ctag.tp{color:var(--up)} .ctag.en{color:var(--gold)} .ctag.sl{color:var(--down)}
-.ztag{position:absolute;font:400 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);opacity:0;animation:fade .6s ease forwards;transform:translateY(-140%)}
-.xh{position:absolute;pointer-events:none;opacity:0;transition:opacity .25s}
-.xh.v{top:0;bottom:0;width:1px;background:linear-gradient(var(--line2),var(--line2)) center/1px 100% no-repeat;border-left:1px dashed rgba(245,245,242,.18);background:none}
-.xh.h{left:0;right:0;height:1px;border-top:1px dashed rgba(245,245,242,.18)}
-.chartwrap.hov .xh{opacity:1}
-.chartnote{position:absolute;right:var(--gut);top:94px;font:400 10.5px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
-
-.hcopy{position:relative;z-index:2;margin-top:auto;padding:0 var(--gut) clamp(28px,5vh,56px);display:grid;grid-template-columns:1fr minmax(280px,380px);gap:40px;align-items:end}
-.eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:22px}
-.eyebrow::before{content:"";width:32px;height:1px;background:var(--gold)}
-h1{font-size:clamp(44px,7.3vw,116px);font-weight:400;letter-spacing:-.05em;line-height:.93}
-h1 .ln{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
-h1 .ln>span{display:inline-block;white-space:nowrap}
-h1 .s{color:var(--gold);letter-spacing:-.025em;padding-right:.04em}
-.hside p{font-size:16px;line-height:1.55;margin-bottom:24px}
-.hside .btns{display:flex;gap:10px;flex-wrap:wrap}
-.session{position:relative;z-index:2;border-top:1px solid var(--line);padding:16px var(--gut);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font:400 11.5px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
-.session b{color:var(--ink);font-weight:500}
-.session .open{color:var(--up)}
-.sdot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--up);margin-right:8px;vector-effect:none;box-shadow:0 0 0 3px rgba(93,187,142,.18)}
-.session .closed .sdot{background:var(--faint);box-shadow:none}
-.sesslist{display:flex;gap:22px}
-.sesslist span{opacity:.55}
-.sesslist span.on{opacity:1;color:var(--ink)}
-
-/* entrance */
-.js .in-1,.js .in-2,.js .in-3,.js .in-4,.js .in-5{opacity:0}
-.js h1 .ln>span{transform:translateY(105%)}
-.ready .in-1,.ready .in-2,.ready .in-3,.ready .in-4,.ready .in-5{animation:rise .9s var(--e-out) forwards}
-.ready h1 .ln>span{animation:lineup 1.1s var(--e-out) forwards}
-.ready h1 .ln:nth-child(2)>span{animation-delay:.12s}
-.ready .in-1{animation-delay:0s}.ready .in-2{animation-delay:.1s}.ready .in-3{animation-delay:.45s}.ready .in-4{animation-delay:.6s}.ready .in-5{animation-delay:.8s}
-@keyframes rise{from{opacity:0;transform:translateY(22px);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
-@keyframes lineup{to{transform:none}}
-
-/* fail-safe: final state */
-.done .in-1,.done .in-2,.done .in-3,.done .in-4,.done .in-5,.done h1 .ln>span,.done .cd,.done .zone,.done .lvl,.done .ldot,.done .ctag,.done .ztag{animation:none!important;opacity:1!important;transform:none!important;filter:none!important}
-.done .ztag{transform:translateY(-140%)!important}.done .ctag{transform:translateY(-50%)!important}.done .ring{display:none}
-
-/* sections */
-section{padding:clamp(96px,13vw,168px) 0;position:relative}
-.shead{display:grid;grid-template-columns:1.5fr minmax(260px,380px);gap:40px;align-items:end;margin-bottom:clamp(44px,6vw,72px)}
-.shead h2{margin-bottom:0}
-.shead p{font-size:16.5px}
-
-/* about */
-.about{display:grid;grid-template-columns:minmax(300px,520px) 1fr;gap:clamp(40px,6vw,96px);align-items:center}
-.portrait{position:relative;aspect-ratio:1/1.08;border-radius:28px;overflow:hidden;background:radial-gradient(120% 80% at 50% 100%,#1B1B1E 0%,var(--bg2) 60%);border:1px solid var(--line)}
-.xau{position:absolute;left:50%;top:6%;transform:translateX(-50%);font:600 clamp(80px,13vw,190px)/.8 var(--sans);letter-spacing:-.07em;color:transparent;-webkit-text-stroke:1px rgba(198,244,50,.38);white-space:nowrap;user-select:none}
-.portrait img{position:absolute;left:50%;bottom:0;width:96%;transform:translateX(-50%);filter:drop-shadow(0 0 1px rgba(198,244,50,.35)) drop-shadow(-18px 0 40px rgba(198,244,50,.10));transition:transform 1s var(--e-out)}
-.portrait:hover img{transform:translateX(-50%) scale(1.025)}
-.portrait figcaption{position:absolute;left:18px;bottom:18px;display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(11,11,12,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line2);font:400 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
-.about p.body{font-size:17.5px;line-height:1.65;max-width:32rem;color:var(--mute)}
-.about p.body b{color:var(--ink);font-weight:400}
-.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:clamp(28px,5vw,72px);margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
-.facts b{display:block;font:400 clamp(44px,5vw,64px)/.9 var(--serif);letter-spacing:-.02em;color:var(--ink)}
-.facts span{display:block;margin-top:10px;font:400 11px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
-
-/* product rows */
-.rows{border-top:1px solid var(--line)}
-.row{position:relative;display:grid;grid-template-columns:64px 1.1fr 1.4fr 48px;gap:28px;align-items:center;padding:34px 8px;border-bottom:1px solid var(--line);cursor:pointer;transition:padding .45s var(--e-out),background .35s}
-.row::before{content:"";position:absolute;left:0;top:-1px;height:1px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--e-out)}
-.row:hover,.row:focus-visible{padding-left:22px;background:linear-gradient(90deg,rgba(198,244,50,.06),transparent 60%)}
-.row:hover::before,.row:focus-visible::before{transform:scaleX(1)}
-.row .n{font:400 12px/1 var(--mono);letter-spacing:.1em;color:var(--faint)}
-.row h3{font-size:clamp(24px,2.6vw,34px)}
-.row h3 small{display:block;margin-top:10px;font:400 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
-.row p{font-size:15.5px;max-width:34rem}
-.row .go{width:48px;height:48px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;transition:background .3s,color .3s,border-color .3s,transform .45s var(--e-out)}
-.row .go svg{width:16px;height:16px}
-.row:hover .go,.row:focus-visible .go{background:var(--ink);color:var(--bg);border-color:var(--ink);transform:rotate(-45deg)}
-
-/* algos */
-.algo{display:grid;grid-template-columns:1fr minmax(320px,460px);gap:clamp(36px,5vw,72px);align-items:start}
-.algo .row,.toolcols .row{grid-template-columns:48px 1fr auto 44px;padding:26px 6px}
-.algo .row h3,.toolcols .row h3{font-size:clamp(21px,2vw,26px)}
-.algo .row .go,.toolcols .row .go{width:44px;height:44px}
-.pilltag{font:400 10.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:7px 11px;border-radius:999px;border:1px solid var(--line2);color:var(--mute);white-space:nowrap}
-.pilltag.g{border-color:rgba(198,244,50,.5);color:var(--gold)}
-.pilltag.r{border-color:rgba(226,103,94,.45);color:var(--down)}
-.live{background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:22px;position:sticky;top:96px}
-.live .lh{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
-.live .lh span{display:flex;align-items:center;font:400 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-.live a.w{display:block;border-radius:14px;overflow:hidden;background:var(--bg2);border:1px solid var(--line)}
-.live img{width:100%;height:auto;display:block;aspect-ratio:400/250}
-.live p{font-size:13px;margin-top:14px;line-height:1.5}
-.live .btn{margin-top:18px;width:100%;justify-content:space-between}
-
-/* free algo */
-.badge{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;padding:5px 14px 5px 5px;border-radius:999px;border:1px solid var(--line2);background:rgba(11,11,12,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:13.5px;color:var(--mute);text-decoration:none;transition:border-color .25s}
-.badge b{background:var(--gold);color:#0B0B0C;font:600 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-radius:999px}
-.badge:hover{border-color:var(--gold);color:var(--ink)}
-.freealgo .card{border:1px solid var(--line2);border-radius:32px;background:radial-gradient(700px circle at 85% 0%,rgba(198,244,50,.09),transparent 60%),var(--bg2);padding:clamp(28px,4vw,56px)}
-.zeros{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:8px 0 40px}
-.zeros div{padding:28px 24px 26px 0}
-.zeros div+div{padding-left:28px;border-left:1px solid var(--line)}
-.zeros b{display:block;font:400 clamp(52px,6.4vw,96px)/.9 var(--serif);letter-spacing:-.02em;color:var(--gold)}
-.zeros span{display:block;margin-top:12px;font:400 11px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
-.hsteps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:hs;margin-bottom:36px}
-.hsteps li{counter-increment:hs;padding-top:18px;border-top:1px solid var(--line2)}
-.hsteps li::before{content:"0" counter(hs);display:block;font:400 12px/1 var(--mono);letter-spacing:.12em;color:var(--gold);margin-bottom:14px}
-.hsteps b{display:block;font-size:19px;font-weight:500;letter-spacing:-.02em;margin-bottom:6px}
-.hsteps p{font-size:15px;line-height:1.55}
-.fcta{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.fcta button.btn{cursor:pointer;font:500 14.5px/1 var(--sans)}
-.toolcols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
-.colh{display:block;margin-bottom:16px}
-.toolfoot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
-.toolfoot p{font-size:15px;max-width:34rem}
-@media (max-width:820px){.zeros{grid-template-columns:1fr}.zeros div,.zeros div+div{padding:22px 0;border-left:0}.zeros div+div{border-top:1px solid var(--line)}.hsteps{grid-template-columns:1fr}}
-@media (max-width:640px){.fcta .btn{flex:1 1 100%;justify-content:space-between}.badge{font-size:12.5px}}
-
-/* manifesto */
-.manifesto{padding:clamp(96px,12vw,160px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.manifesto p.big{font-size:clamp(30px,4.4vw,62px);line-height:1.08;letter-spacing:-.04em;color:var(--ink);max-width:22ch;max-width:1080px}
-.manifesto .w{opacity:.16;transition:opacity .25s linear}
-.manifesto .w.on{opacity:1}
-.manifesto .w.s{color:var(--gold)}
-.manifesto .label{display:block;margin-bottom:34px}
-
-/* videos */
-.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.vcard{display:flex;flex-direction:column;text-decoration:none;color:inherit;border-radius:22px;overflow:hidden;background:var(--bg2);border:1px solid var(--line);transition:border-color .35s,transform .45s var(--e-out)}
-.vcard:hover,.vcard:focus-visible{border-color:rgba(198,244,50,.45);transform:translateY(-4px)}
-.vthumb{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
-.vthumb img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.85);transition:transform .7s var(--e-out),filter .5s}
-.vcard:hover .vthumb img{transform:scale(1.05);filter:saturate(1)}
-.play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,transparent 45%,rgba(11,11,12,.55))}
-.play i{width:58px;height:58px;border-radius:50%;background:rgba(245,245,242,.92);display:grid;place-items:center;transition:transform .35s var(--e-out)}
-.vcard:hover .play i{transform:scale(1.08)}
-.play svg{width:20px;height:20px;margin-left:3px;fill:var(--bg)}
-.vtag{position:absolute;top:12px;left:12px;font:400 10.5px/1 var(--mono)!important;font-style:normal;letter-spacing:.14em;text-transform:uppercase;background:rgba(11,11,12,.7);backdrop-filter:blur(8px);color:var(--ink);padding:7px 11px;border-radius:999px}
-.vbody{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
-.vbody h3{font-size:19px;line-height:1.25;font-weight:500;letter-spacing:-.025em}
-.vbody p{font-size:14.5px;flex:1;line-height:1.55}
-.vbody .more{font:400 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--faint);transition:color .25s;margin-top:6px}
-.vcard:hover .more{color:var(--gold)}
-.rnote{font-size:12.5px;color:var(--faint);max-width:720px;margin-top:22px}
-
-/* reviews: paper sheet */
-.paper{background:var(--paper);color:var(--paperink);border-radius:clamp(28px,4vw,48px)}
-.paper p{color:var(--papermute)}
-.paper .label{color:rgba(11,11,12,.45)}
-.paper .label b{color:#5C7A00}
-.paper h2 .s{color:rgba(11,11,12,.55)}
-.ctl{display:flex;gap:10px}
-.ctl button{width:52px;height:52px;border-radius:50%;border:1px solid var(--paperline);background:transparent;cursor:pointer;color:var(--paperink);display:grid;place-items:center;transition:background .25s,color .25s,border-color .25s}
-.ctl button svg{width:18px;height:18px}
-.ctl button:hover{background:var(--paperink);color:var(--paper);border-color:var(--paperink)}
-.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px var(--gut) 8px;scroll-padding-left:var(--gut);scrollbar-width:none;margin:0 calc(var(--gut)*-1)}
-.track::-webkit-scrollbar{display:none}
-.quote{flex:0 0 min(420px,84%);scroll-snap-align:start;display:flex;flex-direction:column;justify-content:space-between;gap:28px;padding:30px 28px 26px;border-radius:24px;background:#FFFFFF;border:1px solid var(--paperline);transition:transform .45s var(--e-out)}
-.quote:hover{transform:translateY(-4px)}
-.quote .q{color:var(--paperink);font-size:16.5px;line-height:1.6;letter-spacing:-.01em}
-.quote .q::before{content:"\201C";display:block;font:400 72px/.6 var(--serif);color:#5C7A00;margin-bottom:14px;height:34px}
-.who{font:400 11px/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:rgba(11,11,12,.5);padding-top:18px;border-top:1px solid var(--paperline)}
-.who b{display:block;color:var(--paperink);font:500 15px/1.3 var(--sans);letter-spacing:-.015em;text-transform:none;margin-bottom:2px}
-.verify{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:44px;padding:26px 28px;border-radius:24px;background:var(--paperink);color:var(--ink)}
-.verify b{display:flex;align-items:center;font-size:18px;font-weight:500;letter-spacing:-.02em}
-.verify p{font-size:14.5px;margin-top:6px;max-width:560px;color:var(--mute)}
-.paper .rnote{color:rgba(11,11,12,.5)}
-
-/* faq */
-.faqgrid{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:clamp(40px,6vw,96px);align-items:start}
-.tabs{display:inline-flex;border:1px solid var(--line2);border-radius:999px;padding:4px;margin-top:10px}
-.tabs button{border:0;background:transparent;padding:11px 22px;border-radius:999px;font:500 14px/1 var(--sans);cursor:pointer;color:var(--mute);transition:background .3s var(--e-io),color .3s}
-.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
-.faq[hidden]{display:none}
-details{border-bottom:1px solid var(--line)}
-details:first-child{border-top:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 2px;font-weight:500;font-size:18px;letter-spacing:-.02em;transition:color .2s}
-summary:hover{color:var(--gold)}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";flex:0 0 30px;height:30px;border-radius:50%;border:1px solid var(--line2);background:linear-gradient(var(--ink),var(--ink)) center/10px 1px no-repeat,linear-gradient(var(--ink),var(--ink)) center/1px 10px no-repeat;transition:transform .4s var(--e-out),background-color .3s}
-details[open] summary::after{transform:rotate(45deg)}
-details .a{padding:0 2px 28px;max-width:640px;font-size:16px;animation:slide .45s var(--e-out)}
-@keyframes slide{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
-
-/* masterclass */
-.free{text-align:center;overflow:hidden}
-.free .big{color:var(--ink);font-size:clamp(72px,13vw,200px);font-weight:400;letter-spacing:-.06em;line-height:.85;margin:24px 0 30px}
-.free .big .s{color:var(--gold);letter-spacing:-.03em}
-.free p{max-width:34rem;margin:0 auto 34px;font-size:17.5px}
-.free .btns{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
-.yt{width:18px;height:18px}
-
-/* footer */
-footer{padding:80px 0 40px;border-top:1px solid var(--line);overflow:hidden}
-.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;align-items:center;margin-bottom:56px}
-.flinks{display:flex;gap:26px;flex-wrap:wrap;font-size:14px}
-.flinks a{text-decoration:none;color:var(--mute);transition:color .2s}
-.flinks a:hover{color:var(--ink)}
-.disc{font-size:11.5px;line-height:1.75;color:rgba(245,245,242,.42);margin-bottom:14px;max-width:980px}
-.disc strong{color:var(--mute);font-weight:500}
-.fbase{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font:400 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-top:30px}
-.fbase a{text-decoration:none;color:var(--faint)} .fbase a:hover{color:var(--ink)}
-.mega{font:500 clamp(64px,16.5vw,260px)/.8 var(--sans);letter-spacing:-.075em;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(245,245,242,.18);margin:60px 0 -0.12em;text-align:center;user-select:none}
-.mega i{font-style:normal;-webkit-text-stroke:0;color:var(--gold)}
-
-/* fab */
-.fab{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:30;display:flex;align-items:center;gap:10px;height:52px;padding:0 20px 0 6px;border-radius:999px;background:rgba(20,20,22,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line2);color:var(--ink);text-decoration:none;font-weight:500;font-size:14px;opacity:0;transform:translateY(16px);transition:opacity .5s var(--e-out),transform .5s var(--e-out),border-color .25s}
-.fab.show{opacity:1;transform:none}
-.fab:hover{border-color:rgba(198,244,50,.6)}
-.fab i{width:40px;height:40px;border-radius:50%;background:#229ED9;display:grid;place-items:center}
-.fab svg{width:20px;height:20px;fill:#fff}
-
-/* dialog */
-dialog.pd{border:0;padding:0;background:transparent;width:min(700px,94vw);max-width:none;max-height:92vh;margin:auto;color:var(--ink)}
-dialog.pd::backdrop{background:rgba(5,5,4,.66);backdrop-filter:blur(8px);animation:fade2 .3s ease}
-.pd-card{position:relative;background:var(--bg2);border-radius:28px;border:1px solid var(--line2);padding:44px 40px 34px;max-height:92vh;overflow:auto;animation:prise .5s var(--e-out)}
-@keyframes prise{from{opacity:0;transform:translateY(26px) scale(.985)}to{opacity:1;transform:none}}
-@keyframes fade2{from{opacity:0}to{opacity:1}}
-.pd-x{position:absolute;top:18px;right:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);background:transparent;cursor:pointer;font-size:20px;color:var(--ink);transition:border-color .25s,transform .4s var(--e-out)}
-.pd-x:hover{border-color:var(--ink);transform:rotate(90deg)}
-.pd-tag{display:inline-block;font:400 10.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(198,244,50,.45);padding:7px 12px;border-radius:999px;margin-bottom:18px}
-.pd h3{font-size:clamp(30px,4.4vw,44px);letter-spacing:-.045em;font-weight:400;line-height:1;margin:0 48px 14px 0}
-.pd .sum{font-size:16.5px;margin-bottom:8px}
-.pd h4{font:400 11px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin:30px 0 14px}
-.pd .ck{list-style:none}
-.pd .ck li{padding-left:26px;position:relative;margin-bottom:10px;font-size:15px;color:var(--mute)}
-.pd .ck li::before{content:"";position:absolute;left:2px;top:.62em;width:10px;height:1px;background:var(--gold)}
-.pd .steps{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));counter-reset:st}
-.pd .steps div{counter-increment:st;border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--bg);font-size:14px;color:var(--mute);opacity:0;animation:prise .5s var(--e-out) forwards}
-.pd .steps div:nth-child(2){animation-delay:.08s}.pd .steps div:nth-child(3){animation-delay:.16s}
-.pd .steps div::before{content:"0" counter(st);display:block;font:400 30px/1 var(--serif);color:var(--gold);margin-bottom:8px}
-.pd .best{font-size:15px}
-.pd .good{margin-top:24px;border-left:1px solid var(--gold);background:var(--goldsoft);border-radius:0 12px 12px 0;padding:14px 16px;font-size:14px;color:var(--mute)}
-.pd .good b{color:var(--ink);font-weight:500}
-.pd-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
-.kf{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;margin:22px 0 4px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.kf div{padding:14px 16px;background:var(--bg2)}
-.kf small{display:block;font:400 10px/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-bottom:6px}
-.kf b{font-size:14.5px;font-weight:500}
-.pd .inc{font-size:12.5px;margin:16px 0 0;color:var(--faint)}
-body.lock{overflow:hidden}
-
-/* reveal */
-.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--e-out),transform .9s var(--e-out)}
-.js .rv.in{opacity:1;transform:none}
-
-@media (max-width:1000px){
- .links{display:none}
- .burger{display:grid}
- .hcopy{grid-template-columns:1fr;gap:26px}
- .about,.algo,.faqgrid,.toolcols{grid-template-columns:1fr}
- .shead{grid-template-columns:1fr;gap:18px}
- .vgrid{grid-template-columns:1fr 1fr}
- .live{position:relative;top:0}
- .row{grid-template-columns:40px 1fr 44px}
- .row p{grid-column:2/3}
- .row .go{grid-row:1;grid-column:3}
-}
-@media (max-width:640px){
- .navcta{display:none}
- .hero{min-height:680px}
- .chartwrap{top:72px;bottom:400px;-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 25%);mask-image:linear-gradient(0deg,transparent 0,#000 25%)}
- .chartnote{top:80px}
- .hside .btns .btn{flex:1 1 100%;justify-content:space-between}
- .session{font-size:10.5px}
- .sesslist{display:none}
- .vgrid{grid-template-columns:1fr}
- .row{gap:14px;padding:26px 4px}
- .row:hover{padding-left:4px}
- .algo .row,.toolcols .row{grid-template-columns:32px 1fr 44px}
- .algo .row .pilltag,.toolcols .row .pilltag{grid-column:2;grid-row:2;justify-self:start}
- .facts{grid-template-columns:repeat(3,1fr);gap:18px}
- .fab span{display:none}.fab{padding:0 6px}
- .pd-card{padding:38px 22px 26px}
- .ctag{font-size:10px;padding:5px 8px}
- .eyebrow,.ztag{display:none}
- .chartwrap{bottom:470px}
-}
-@media (max-height:760px) and (min-width:1001px){h1{font-size:clamp(46px,7vw,100px)}}
-@media (prefers-reduced-motion:reduce){
- *,*::before,*::after{animation-duration:.001s!important;animation-delay:0s!important;transition:none!important}
- .js .rv{opacity:1;transform:none}
- .manifesto .w{opacity:1}
- html{scroll-behavior:auto}
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="grain" aria-hidden="true"></div>
-
 <nav id="nav"><div class="wrap">
   <a class="brand in-1" href="#top">Rushi Trades<i>.</i></a>
   <div class="links in-1">
     <a href="#free-algo">Free algo</a>
-    <a href="#tools">Tools</a>
+    <a href="#tools">Tools</a><a href="#calculator">Lot calculator</a>
     <a href="#reviews">Reviews</a>
     <a href="#faq">FAQ</a>
     <a href="#masterclass">Masterclass</a>
@@ -411,16 +42,18 @@ body.lock{overflow:hidden}
   </div>
 </div></nav>
 <div class="mmenu" id="mmenu">
-  <a href="#free-algo">Free algo</a><a href="#tools">Tools</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#masterclass">Masterclass</a><a href="https://forms.gle/aYCPpiXSLwxcCtxc7" target="_blank" rel="noopener">Get the free algo</a>
+  <a href="#free-algo">Free algo</a><a href="#tools">Tools</a><a href="#calculator">Lot calculator</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#masterclass">Masterclass</a><a href="https://forms.gle/aYCPpiXSLwxcCtxc7" target="_blank" rel="noopener">Get the free algo</a>
 </div>
 
-<header class="hero" id="top">
+<div class="film" id="film"><header class="hero" id="top">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <span class="gtag tp" id="l-tp" aria-hidden="true">Take profit</span><span class="gtag en" id="l-en" aria-hidden="true">Entry</span><span class="gtag sl" id="l-sl" aria-hidden="true">Stop loss</span>
   <div class="chartwrap" id="chartwrap" role="img" aria-label="Illustration: gold price pulls back into a demand zone, fills the entry, then rallies to take profit. Entry, take profit and stop loss are marked on the chart.">
     <svg id="chart" preserveAspectRatio="none" aria-hidden="true"></svg>
     <div class="tags" id="tags" aria-hidden="true"></div>
     <div class="xh v" id="xv"></div><div class="xh h" id="xhh"></div>
   </div>
-  <span class="chartnote in-2" aria-hidden="true">XAUUSD · 15m · illustration</span>
+  <span class="chartnote in-2" aria-hidden="true">XAUUSD · simulated prices</span>
 
   <div class="hcopy">
     <div>
@@ -428,11 +61,12 @@ body.lock{overflow:hidden}
       <h1><span class="ln"><span>Wait for the zone.</span></span><span class="ln"><span>Then take the <em class="s">trade.</em></span></span></h1>
     </div>
     <div class="hside">
-      <p class="in-3">Start with the free Hedge Algo: copy its trades into your own account at no cost. Then explore indicators and algos built for XAUUSD and index traders.</p>
+      <p class="in-3">Copy my free Hedge Algo’s trades into your own account, or trade with indicators built for XAUUSD and index traders.</p>
       <div class="btns in-4">
         <a class="btn" href="https://forms.gle/aYCPpiXSLwxcCtxc7" target="_blank" rel="noopener">Get the free algo <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
         <a class="btn ghost" href="https://t.me/rushitradess" target="_blank" rel="noopener">Join the community</a>
       </div>
+      <span class="cue in-5" aria-hidden="true">Scroll to move price</span>
     </div>
   </div>
   <div class="session in-5" aria-live="off">
@@ -440,7 +74,12 @@ body.lock{overflow:hidden}
     <span class="sesslist" id="sessList"><span data-s="syd">Sydney</span><span data-s="tok">Tokyo</span><span data-s="lon">London</span><span data-s="ny">New York</span></span>
     <span id="sessClock">IST --:--</span>
   </div>
-</header>
+  <div class="beat" data-r=".15,.4"><b>Not yet.</b><p>Price bounces and it looks tempting. This is where most traders jump in.</p></div>
+  <div class="beat now" data-r=".5,.67"><b>Now.</b><p>Price is in the zone. Your entry, target and stop are set before you click.</p></div>
+  <div class="beat run" data-r=".74,1"><b>Let it run.</b><p>Some zones fail, and the stop is there for that. You only control the plan.</p></div>
+  <span class="film-bar" aria-hidden="true"><i></i></span>
+</header></div>
+<div class="over" id="main">
 
 <section id="free-algo" class="freealgo"><div class="wrap"><div class="card">
   <div class="shead">
@@ -449,9 +88,9 @@ body.lock{overflow:hidden}
     <p class="rv">My main algo. It takes hedge trades based on reversal and institutional strategies, and you copy them straight into your own trading account.</p>
   </div>
   <div class="zeros rv">
-    <div><b>₹0</b><span>Upfront cost</span></div>
-    <div><b>0%</b><span>Profit sharing</span></div>
-    <div><b>No VPS</b><span>Nothing to install</span></div>
+    <div><b><span><i>₹</i>0</span></b><span>Upfront cost</span></div>
+    <div><b><span>0%</span></b><span>Profit sharing</span></div>
+    <div><b><span>No VPS</span></b><span>Nothing to install</span></div>
   </div>
   <ol class="hsteps rv">
     <li><b>Register</b><p>Fill in the free registration form.</p></li>
@@ -468,7 +107,7 @@ body.lock{overflow:hidden}
 <section id="about"><div class="wrap about">
   <figure class="portrait rv">
     <span class="xau" aria-hidden="true">XAU</span>
-    <img src="profile.png" alt="Rushi, founder of Rushi Trades" width="1254" height="1254">
+    <img src="rushi.webp" decoding="async" alt="Rushi, founder of Rushi Trades" width="900" height="900">
     <figcaption><span class="sdot"></span>Full-time trader</figcaption>
   </figure>
   <div>
@@ -541,21 +180,21 @@ body.lock{overflow:hidden}
     <div>
       <span class="label colh rv">Indicators · TradingView</span>
       <div class="rows">
-      <div class="row rv" data-p="scalp" role="button" tabindex="0" aria-label="Elite Liquidity Scalping: view details"><span class="n">I1</span><h3>Elite Liquidity Scalping<small>Used on YouTube Live</small></h3><span class="pilltag g">New</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
-      <div class="row rv" data-p="alpha" role="button" tabindex="0" aria-label="Elite Alpha Indicator: view details"><span class="n">I2</span><h3>Elite Alpha Indicator<small>Entry limits + alerts</small></h3><span class="pilltag">Elite</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
-      <div class="row rv" data-p="signal" role="button" tabindex="0" aria-label="Elite Signal Indicator: view details"><span class="n">I3</span><h3>Elite Signal Indicator<small>Signals with TP and SL</small></h3><span class="pilltag">Elite</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
-      <div class="row rv" data-p="zones" role="button" tabindex="0" aria-label="Institutional Zones Mapper: view details"><span class="n">I4</span><h3>Institutional Zones Mapper<small>Supply &amp; demand zones</small></h3><span class="pilltag g">Free</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="scalp" role="button" tabindex="0" aria-label="Elite Liquidity Scalping: view details"><span class="n"><svg viewBox="0 0 96 56" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 14 20 22 32 16 44 30 52 26 58 48 64 28 92 10"/><path class="l" d="M36 40H80" stroke-dasharray="4 4"/><circle class="l" cx="58" cy="48" r="4"/></svg></span><h3>Elite Liquidity Scalping<small>Used on YouTube Live</small></h3><span class="pilltag g">New</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="alpha" role="button" tabindex="0" aria-label="Elite Alpha Indicator: view details"><span class="n"><svg viewBox="0 0 96 56" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10 24 18 36 14 54 40 70 26 92 12"/><path class="l" d="M4 40H92"/><circle class="l" cx="54" cy="40" r="4"/></svg></span><h3>Elite Alpha Indicator<small>Entry limits + alerts</small></h3><span class="pilltag">Elite</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="signal" role="button" tabindex="0" aria-label="Elite Signal Indicator: view details"><span class="n"><svg viewBox="0 0 96 56" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 38 22 30 34 36 60 20 74 24 92 10"/><path class="l" d="M34 10H92M34 36H92" /><path d="M34 50H92" stroke-dasharray="4 4"/><circle class="l" cx="34" cy="36" r="4"/></svg></span><h3>Elite Signal Indicator<small>Signals with TP and SL</small></h3><span class="pilltag">Elite</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="zones" role="button" tabindex="0" aria-label="Institutional Zones Mapper: view details"><span class="n"><svg viewBox="0 0 96 56" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect class="l" x="2" y="4" width="92" height="10"/><rect class="l" x="2" y="42" width="92" height="10"/><path d="M4 28 18 14 34 40 52 16 70 42 92 22"/></svg></span><h3>Institutional Zones Mapper<small>Supply &amp; demand zones</small></h3><span class="pilltag g">Free</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
       </div>
     </div>
     <div>
       <span class="label colh rv">Algos · Copy trading &amp; MT5</span>
       <div class="rows">
-      <div class="row rv" data-p="hedge" role="button" tabindex="0" aria-label="Hedge Algo: view details"><span class="n">A1</span><h3>Hedge Algo<small>Main algo · copy trading</small></h3><span class="pilltag g">Free</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
-      <div class="row rv" data-p="botliq" role="button" tabindex="0" aria-label="Elite Liquidity Bot: view details"><span class="n">A2</span><h3>Elite Liquidity Bot<small>Gold + Bitcoin</small></h3><span class="pilltag" id="liqpill">Launching soon</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
-      <div class="row rv" data-p="botalpha" role="button" tabindex="0" aria-label="Elite Alpha Bot: view details"><span class="n">A3</span><h3>Elite Alpha Bot<small>About 1 to 2 trades a day</small></h3><span class="pilltag">Elite</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
-      <div class="row rv" data-p="botgrid" role="button" tabindex="0" aria-label="Elite Grid Bot: view details"><span class="n">A4</span><h3>Elite Grid Bot<small>One-direction averaging</small></h3><span class="pilltag">Elite</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
-      <div class="row rv" data-p="botnano" role="button" tabindex="0" aria-label="Elite Nano Grid Bot: view details"><span class="n">A5</span><h3>Elite Nano Grid Bot<small>Lighter grid</small></h3><span class="pilltag">Elite</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
-      <div class="row rv" data-p="bothft" role="button" tabindex="0" aria-label="Elite HFT Grid Bot: view details"><span class="n">A6</span><h3>Elite HFT Grid Bot<small>High-frequency grid</small></h3><span class="pilltag r">High risk</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="hedge" role="button" tabindex="0" aria-label="Hedge Algo: view details"><span class="n"><svg viewBox="0 0 96 56" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path class="l" d="M4 28H34L62 10H92"/><path d="M34 28 62 46H92"/><circle class="l" cx="34" cy="28" r="4"/></svg></span><h3>Hedge Algo<small>Main algo · copy trading</small></h3><span class="pilltag g">Free</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="botliq" role="button" tabindex="0" aria-label="Elite Liquidity Bot: view details"><span class="n"><svg viewBox="0 0 96 56" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20 18 34 28 26 40 36 48 50 56 30 74 22 92 8"/><path class="l" d="M4 38H60" stroke-dasharray="4 4"/><circle class="l" cx="48" cy="50" r="4"/></svg></span><h3>Elite Liquidity Bot<small>Gold + Bitcoin</small></h3><span class="pilltag" id="liqpill">Launching soon</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="botalpha" role="button" tabindex="0" aria-label="Elite Alpha Bot: view details"><span class="n"><svg viewBox="0 0 96 56" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12 30 20 48 42 66 24 92 10"/><path class="l" d="M20 42H92M20 10H92"/><path d="M20 51H92" stroke-dasharray="4 4"/></svg></span><h3>Elite Alpha Bot<small>About 1 to 2 trades a day</small></h3><span class="pilltag">Elite</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="botgrid" role="button" tabindex="0" aria-label="Elite Grid Bot: view details"><span class="n"><svg viewBox="0 0 96 56" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 8 30 22 52 46 72 26 92 14"/><path class="l" d="M16 14H92M30 22H92M40 34H92M52 46H92"/></svg></span><h3>Elite Grid Bot<small>One-direction averaging</small></h3><span class="pilltag">Elite</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="botnano" role="button" tabindex="0" aria-label="Elite Nano Grid Bot: view details"><span class="n"><svg viewBox="0 0 96 56" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12 34 26 52 40 72 26 92 16"/><path class="l" d="M34 26H92M52 40H92"/></svg></span><h3>Elite Nano Grid Bot<small>Lighter grid</small></h3><span class="pilltag">Elite</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div class="row rv" data-p="bothft" role="button" tabindex="0" aria-label="Elite HFT Grid Bot: view details"><span class="n"><svg viewBox="0 0 96 56" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20 10 28 16 18 22 32 28 22 34 38 40 26 46 42 52 30 58 44 64 28 70 36 76 22 84 28 92 14"/><path class="l" d="M4 24H92M4 29H92M4 34H92M4 39H92M4 44H92"/></svg></span><h3>Elite HFT Grid Bot<small>High-frequency grid</small></h3><span class="pilltag r">High risk</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
       </div>
     </div>
   </div>
@@ -565,9 +204,28 @@ body.lock{overflow:hidden}
   </div>
 </div></section>
 
+<section id="calculator"><div class="wrap">
+  <div class="shead">
+    <div><span class="label rv">[ 07 ] <b>Free tool</b> · Lot size</span>
+    <h2 class="rv">Know your size<br><span class="s">before you buy.</span></h2></div>
+    <p class="rv">A free gold (XAUUSD) lot size calculator. Set your risk first, and the lot size follows.</p>
+  </div>
+  <div class="calcgrid">
+  <p class="lots"><span id="c-lots">0.02</span><small>lots</small></p>
+  <p class="says" id="c-says" aria-live="polite">If your stop is hit, you lose about $10.00, or 1.00% of your account.</p>
+  <div class="fields">
+    <div class="field"><label for="c-bal">Account balance</label><div class="money">$<input id="c-bal" type="number" inputmode="decimal" min="0" step="any" value="1000"></div></div>
+    <div class="field"><div class="rlab"><label for="c-risk">Risk on this trade</label><output id="c-riskv" for="c-risk">1%</output></div><input id="c-risk" type="range" min="0.25" max="10" step="0.25" value="1"><small>Keep it between 1 and 3% per trade.</small></div>
+    <div class="field"><label for="c-stop">Stop loss distance, in gold price</label><div class="money">$<input id="c-stop" type="number" inputmode="decimal" min="0" step="any" value="5"></div><small>Buying at 4,000 with a stop at 3,995 is a $5 distance.</small></div>
+    <details id="c-adv"><summary>My broker’s contract size is different</summary><div class="field"><label for="c-oz">Ounces per lot</label><div class="money"><input id="c-oz" type="number" inputmode="decimal" min="0" step="any" value="100"></div><small>100 on standard accounts. Check yours in MT5 under the symbol’s specification.</small></div></details>
+  </div>
+  <div class="streak" id="c-streak"><h3>If you lose 10 in a row at this risk</h3><div class="bars" id="c-bars" aria-hidden="true"></div><div class="barl"><span>Today</span><span id="c-left"></span></div></div>
+</div>
+</div></section>
+
 <section id="faq"><div class="wrap faqgrid">
   <div>
-    <span class="label rv">[ 07 ] <b>FAQ</b></span>
+    <span class="label rv">[ 08 ] <b>FAQ</b></span>
     <h2 class="rv">Questions, <span class="s">answered.</span></h2>
     <div class="tabs rv" role="tablist">
       <button role="tab" aria-selected="true" data-t="ind">Indicators</button>
@@ -593,13 +251,13 @@ body.lock{overflow:hidden}
       <details><summary>Will it make money every month?</summary><p class="a">No. Algos go through drawdowns and results vary from month to month. Judge it over a longer period, not a few days, and only with risk you can afford.</p></details>
       <details><summary>Do I need to keep my computer on?</summary><p class="a">Not for the free Hedge Algo: it runs through copy trading. The paid MT5 bots only trade while MT5 is running, so most users run them on a VPS.</p></details>
       <details><summary>Can I run it on a prop firm account?</summary><p class="a">Elite Liquidity Bot, Elite Alpha Bot, Elite Grid Bot and Elite Nano Grid Bot can be used on prop firm accounts. Elite HFT Grid Bot is not meant for prop firms. Rules differ between firms, so read yours before running any bot.</p></details>
-      <details><summary>I live in India. Can I trade forex or gold CFDs?</summary><p class="a">Rules for residents of India under RBI and FEMA are strict. This is not legal advice. Read the FEMA disclaimer in the footer and check with a qualified professional before trading on any offshore platform.</p></details>
+      <details id="india"><summary>I live in India. Can I trade forex or gold CFDs?</summary><p class="a">Rules for residents of India under RBI and FEMA are strict. This is not legal advice. Read the FEMA disclaimer in the footer and check with a qualified professional before trading on any offshore platform.</p></details>
     </div>
   </div>
 </div></section>
 
-<section id="masterclass" class="free" style="border-top:1px solid var(--line)"><div class="wrap">
-  <span class="label rv">[ 08 ] <b>100% free</b> · Masterclass</span>
+<section id="masterclass" class="free"><svg class="dial" id="dial" viewBox="0 0 400 400" aria-hidden="true"></svg><div class="wrap">
+  <span class="label rv">[ 09 ] <b>100% free</b> · Masterclass</span>
   <h2 class="big rv">90 days.<br><span class="s">Free.</span></h2>
   <p class="rv">Learn market structure, position sizing and order flow. The full 90-day curriculum is free on my YouTube channel.</p>
   <div class="btns rv">
@@ -623,245 +281,22 @@ body.lock{overflow:hidden}
   <p class="disc"><strong>Testimonials &amp; results disclaimer:</strong> Testimonials and profit figures on this site are unverified messages shared by individual users about their own trading. They reflect personal results and decisions and are not typical, average or guaranteed. Your results can differ widely and will depend on your capital, position sizing, risk management, discipline, broker and market conditions. Trading carries a substantial risk of loss, including loss of your entire capital. Nothing here is a promise or guarantee of profit, and no indicator or algorithm can remove risk.</p>
   <div class="fbase">
     <span>&copy; 2026 Rushi Trades. All rights reserved.</span>
-    <span style="display:flex;gap:22px"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></span>
+    <span style="display:flex;gap:22px"><a href="gold-lot-size-calculator.html">Lot calculator</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></span>
   </div>
-  <div class="mega" aria-hidden="true">Rushi Trades<i>.</i></div>
+  <div class="mega" aria-hidden="true">Rushi Trades<span class="mega-o">Rushi Trades</span></div>
 </div></footer>
+</div>
 
 <dialog class="pd" id="pd" aria-labelledby="pd-title"><div class="pd-card" id="pd-body"></div></dialog>
 
+<div class="dock" id="dock" inert><a class="btn" href="https://forms.gle/aYCPpiXSLwxcCtxc7" target="_blank" rel="noopener">Get the free algo</a><a class="btn ghost" href="https://t.me/rushitradess" target="_blank" rel="noopener">Telegram</a></div>
 <a class="fab" id="fab" href="https://t.me/rushitradess" target="_blank" rel="noopener" aria-label="Chat with Rushi Trades on Telegram">
   <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></i>
   <span>Chat on Telegram</span>
 </a>
-
-<script>
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const root=document.documentElement;
-requestAnimationFrame(()=>requestAnimationFrame(()=>root.classList.add('ready')));
-setTimeout(()=>root.classList.add('done'),3500);
-
-/* ---------- hero chart ---------- */
-(function(){
-  const svg=document.getElementById('chart'),tags=document.getElementById('tags'),wrap=document.getElementById('chartwrap');
-  const NS='http://www.w3.org/2000/svg';
-  const N=64,W=1000,H=400;
-  // seeded random
-  let s=7;const r=()=>(s=(s*16807)%2147483647)/2147483647;
-  // target path (y in price units, 0..100, higher = higher price)
-  const key=[[0,70],[8,74],[16,63],[24,60],[31,48],[37,44],[43,27],[46,22],[50,33],[55,52],[60,71],[63,84]];
-  const tgt=i=>{for(let k=0;k<key.length-1;k++){const[a,ya]=key[k],[b,yb]=key[k+1];if(i>=a&&i<=b)return ya+(yb-ya)*(i-a)/(b-a)}return 84};
-  const ZT=30,ZB=21,EN=29,SL=15,TP=82; // zone top/bottom, entry, stop, target
-  const y=v=>H-(v-6)/(96-6)*H;
-  const step=W/(N+1),cw=step*.52;
-  let prev=tgt(0),fillIdx=-1;
-  const cs=[];
-  for(let i=0;i<N;i++){
-    const o=prev,c=tgt(i)+(r()-.5)*7;
-    let h=Math.max(o,c)+r()*3.2,l=Math.min(o,c)-r()*3.2;
-    if(i===46){l=ZB+.6} // the sweep into the zone
-    cs.push({o,c,h,l});prev=c;
-    if(fillIdx<0&&l<=EN&&i>38)fillIdx=i;
-  }
-  const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e};
-  const X0=innerWidth<640?step*22:0;svg.setAttribute('viewBox',`${X0} 0 ${W-X0} ${H}`);
-  const g=el('g',{class:'cgrid'});[.25,.5,.75].forEach(f=>el('line',{x1:0,x2:W,y1:H*f,y2:H*f},g));
-  const T0=RM?0:.5,DT=RM?0:.026;
-  const zx=step*(38+1)-cw,zEnd=W;
-  el('rect',{class:'zone',x:zx,y:y(ZT),width:zEnd-zx,height:y(ZB)-y(ZT),style:`animation-delay:${T0+DT*36}s`});
-  const lv=(cls,v,d,x0)=>el('line',{class:'lvl '+cls,x1:x0,x2:W,y1:y(v),y2:y(v),style:`animation-delay:${d}s`});
-  const tEn=T0+DT*fillIdx;
-  lv('en',EN,T0+DT*38,zx);lv('sl',SL,T0+DT*39,zx);lv('tp',TP,T0+DT*40,zx);
-  cs.forEach((k,i)=>{
-    const x=step*(i+1),up=k.c>=k.o;
-    const gg=el('g',{class:'cd '+(up?'u':'d')+(i===fillIdx?' hl':''),style:`animation-delay:${T0+DT*i}s`});
-    el('line',{x1:x,x2:x,y1:y(k.h),y2:y(k.l)},gg);
-    const top=y(Math.max(k.o,k.c)),bot=y(Math.min(k.o,k.c));
-    el('rect',{x:x-cw/2,y:top,width:cw,height:Math.max(1.2,bot-top)},gg);
-    k.x=x;
-  });
-  const fx=cs[fillIdx].x;
-  el('circle',{class:'ring',cx:fx,cy:y(EN),r:7,style:`animation-delay:${tEn+.15}s`});
-  el('circle',{class:'ldot',cx:fx,cy:y(EN),r:4,style:`animation-delay:${tEn}s`});
-  // html labels (crisp text regardless of aspect ratio)
-  const pct=v=>(y(v)/H*100)+'%';
-  const tag=(cls,txt,v,d)=>{const t=document.createElement('span');t.className='ctag '+cls;t.textContent=txt;t.style.top=pct(v);t.style.animationDelay=d+'s';tags.appendChild(t)};
-  tag('tp','Take profit',TP,T0+DT*40+.2);tag('en','Entry',EN,T0+DT*38+.2);tag('sl','Stop loss',SL,T0+DT*39+.2);
-  const z=document.createElement('span');z.className='ztag';z.textContent='Demand zone';z.style.left=((zx-X0)/(W-X0)*100+.6)+'%';z.style.top=pct(ZT);z.style.animationDelay=(T0+DT*36+.2)+'s';tags.appendChild(z);
-  // crosshair (desktop only)
-  if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!RM){
-    const xv=document.getElementById('xv'),xh=document.getElementById('xhh');
-    let tx=0,ty=0,cx=0,cy=0,raf=0;
-    const loop=()=>{cx+=(tx-cx)*.22;cy+=(ty-cy)*.22;xv.style.transform=`translateX(${cx}px)`;xh.style.transform=`translateY(${cy}px)`;raf=Math.abs(tx-cx)+Math.abs(ty-cy)>.3?requestAnimationFrame(loop):0};
-    document.querySelector('.hero').addEventListener('pointermove',e=>{const b=wrap.getBoundingClientRect();if(e.clientY<b.top||e.clientY>b.bottom){wrap.classList.remove('hov');return}
-      const snap=Math.round((X0+(e.clientX-b.left)/b.width*(W-X0))/step-1);const i=Math.max(0,Math.min(N-1,snap));tx=(cs[i].x-X0)/(W-X0)*b.width;ty=e.clientY-b.top;wrap.classList.add('hov');if(!raf)raf=requestAnimationFrame(loop)});
-    document.querySelector('.hero').addEventListener('pointerleave',()=>wrap.classList.remove('hov'));
-  }
-})();
-
-/* ---------- session clock ---------- */
-(function(){
-  const now=document.getElementById('sessNow'),clock=document.getElementById('sessClock'),list=document.getElementById('sessList');
-  const S={syd:[21,6],tok:[0,9],lon:[7,16],ny:[12,21]};
-  const names={syd:'Sydney',tok:'Tokyo',lon:'London',ny:'New York'};
-  const inR=(h,[a,b])=>a<b?h>=a&&h<b:h>=a||h<b;
-  function tick(){
-    const d=new Date(),h=d.getUTCHours()+d.getUTCMinutes()/60,wd=d.getUTCDay();
-    const closed=wd===6||(wd===0&&h<21)||(wd===5&&h>=21);
-    const open=closed?[]:Object.keys(S).filter(k=>inR(h,S[k]));
-    list.querySelectorAll('span').forEach(s=>s.classList.toggle('on',open.includes(s.dataset.s)));
-    const ist=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',hour12:false}).format(d);
-    clock.innerHTML='<b>'+ist+'</b> IST';
-    now.className=closed?'closed':'';
-    now.innerHTML='<span class="sdot"></span>'+(closed?'Gold market closed · weekend':(open.length?'<span class="open">Open now</span> · '+open.map(k=>names[k]).join(' + '):'Between sessions'));
-  }
-  tick();setInterval(tick,30000);
-})();
-
-/* ---------- nav, reveal, fab ---------- */
-const nav=document.getElementById('nav'),fab=document.getElementById('fab');
-const onScroll=()=>{nav.classList.toggle('scrolled',scrollY>20);fab.classList.toggle('show',scrollY>innerHeight*.6)};
-addEventListener('scroll',onScroll,{passive:true});onScroll();
-const burger=document.getElementById('burger'),mm=document.getElementById('mmenu');
-const setMenu=o=>{nav.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Close menu':'Open menu');document.body.classList.toggle('lock',o)};
-burger.onclick=()=>setMenu(!nav.classList.contains('open'));
-mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
-addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
-addEventListener('resize',()=>{if(innerWidth>1000)setMenu(false)});
-
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14,rootMargin:'0px 0px -6% 0px'});
-document.querySelectorAll('.rv').forEach(el=>{const sib=[...el.parentElement.children].filter(c=>c.classList.contains('rv'));el.style.transitionDelay=Math.min(sib.indexOf(el),5)*80+'ms';io.observe(el)});
-setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>{const b=el.getBoundingClientRect();if(b.top<innerHeight&&b.bottom>0)el.classList.add('in')}),1200);
-
-/* ---------- manifesto word reveal ---------- */
-(function(){
-  const p=document.getElementById('manifesto');
-  const accent=new Set(['wait,','then','act']);
-  p.innerHTML=p.textContent.trim().split(/\s+/).map(w=>'<span class="w'+(accent.has(w.toLowerCase())?' s':'')+'">'+w+'</span>').join(' ');
-  const ws=[...p.querySelectorAll('.w')];
-  if(RM){ws.forEach(w=>w.classList.add('on'));return}
-  let raf=0;
-  const upd=()=>{raf=0;const b=p.getBoundingClientRect(),vh=innerHeight;const prog=Math.min(1,Math.max(0,(vh*.85-b.top)/(b.height+vh*.35)));const n=Math.round(prog*ws.length*1.05);ws.forEach((w,i)=>w.classList.toggle('on',i<n))};
-  addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(upd)},{passive:true});upd();
-})();
-
-/* ---------- reviews ---------- */
-const tr=document.getElementById('track');
-const stepW=()=>{const c=tr.querySelector('.quote');return c.getBoundingClientRect().width+18};
-document.getElementById('next').onclick=()=>tr.scrollBy({left:stepW(),behavior:RM?'auto':'smooth'});
-document.getElementById('prev').onclick=()=>tr.scrollBy({left:-stepW(),behavior:RM?'auto':'smooth'});
-
-/* ---------- faq tabs ---------- */
-document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
-  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
-  document.getElementById('p-ind').hidden=b.dataset.t!=='ind';
-  document.getElementById('p-algo').hidden=b.dataset.t!=='algo';
-});
-
-/* ---------- product details ---------- */
-const BUY='https://superprofile.bio/vp/rushitrades';
-// Elite Liquidity Bot: set to true on launch day. The pill becomes New and the button goes to the bundle link.
-const LIQ_LIVE=false;
-const FORM='https://forms.gle/aYCPpiXSLwxcCtxc7';
-const RISK='No product removes risk. ';
-const DISC='No profit is guaranteed. Leverage is used in currency and gold trading, past performance cannot guarantee future results, and your capital can be at risk';
-const PD={
-hedge:{tag:'Free · Copy trading',title:'Hedge Algo',link:FORM,cta:'Register for free',
- sum:'My main algo, free for everyone. It takes hedge trades based on reversal and institutional strategies. You open an account through my referral link, deposit, and copy its trades.',
- facts:[['Cost','Free'],['Profit share','None'],['VPS','Not needed'],['Strategy','Reversal + institutional']],
- gets:['No upfront fee and no profit sharing','No VPS and nothing to install: trades copy into your account','Hedge trades based on reversal and institutional strategies','Open to everyone'],
- steps:['Register with the free form','Open an account under my referral link and deposit','Start copy trading: the algo’s trades copy into your account'],
- best:'Anyone who wants to try algo trading without paying for software, a VPS or profit sharing.',
- note:'It is free because you open your trading account through my referral link. Copy trading copies losses as well as profits. '+DISC+'.'},
-scalp:{tag:'New · TradingView indicator',title:'Elite Liquidity Scalping Indicator',bundle:1,
- sum:'A liquidity-based scalping indicator, and the one I use for live trading on YouTube, so you can watch it on real charts before you decide.',
- facts:[['Platform','TradingView'],['Style','Liquidity scalping'],['See it','On YouTube Live'],['Included','In the bundle']],
- gets:['Liquidity-based scalping setups on your chart','The same indicator I trade with on YouTube Live','Built for fast, intraday decisions','Included in the all-in-one bundle'],
- steps:['Add it to your TradingView chart','Wait for a liquidity setup to form','Check the context, size your risk and take the trade'],
- best:'Active intraday traders who want to scalp around liquidity and can watch the chart.',
- note:RISK+'Scalping is fast, and spreads and slippage matter more on short timeframes.'},
-alpha:{tag:'New release · TradingView indicator',title:'Elite Alpha Indicator',bundle:1,
- sum:'An institutional opportunity-based system that gives you non-repaint entry limits in advance, so you can plan the trade before price gets there.',
- facts:[['Platform','TradingView'],['Gives you','Entry limits + alerts'],['Included','In the bundle']],
- gets:['Entry limits shown in advance, built to not repaint','Real-time alerts, so you don’t have to stare at the chart','Clear levels to plan your risk around','Runs inside your own TradingView account'],
- steps:['Add the indicator to your TradingView chart','Wait for an alert and review the planned entry','Manage your risk, then place your order'],
- best:'Traders who like to plan limit entries ahead of time instead of chasing price.',
- note:RISK+'Start on a demo or with small size, and always use a stop loss.'},
-signal:{tag:'TradingView indicator',title:'Elite Signal Indicator',bundle:1,
- sum:'Built natively on Pine Script v5, it filters market noise and plots buy and sell setups with take profit and stop loss marked directly on your chart.',
- facts:[['Platform','TradingView'],['Markets','Gold, NIFTY, forex'],['Included','In the bundle']],
- gets:['Buy and sell signals with TP and SL already drawn','Noise filtering, so you wait for cleaner setups','Used by members on XAUUSD, NIFTY, midcap futures and forex','Used on lower timeframes such as 1m and 5m'],
- steps:['Add it to your chart and pick your market','When a signal appears, check the setup and context','Use the marked SL and TP, and size your risk'],
- best:'Traders with a job or limited screen time who want clear entries and defined risk.',
- note:'It’s a tool, not a magic button. Risk management is still your job, and losing trades will happen.'},
-zones:{tag:'Free · TradingView indicator',title:'Institutional Zones Mapper',link:'https://t.me/rushitradess/2057',
- sum:'An automated tool that maps hidden supply, demand and key institutional liquidity levels directly on your charts.',
- facts:[['Platform','TradingView'],['Cost','Free'],['Shows','Supply & demand zones']],
- gets:['Supply, demand and key reversal zones drawn for you','Free to use','A clear map of where price may react','Pairs well with the Elite Signal Indicator'],
- steps:['Add it to your chart','Mark the zones near current price','Plan trades around them, with your own confirmation'],
- best:'Anyone who wants to see key levels without drawing them by hand.',
- note:'Zones show areas where price may react. They are not guaranteed turning points.'},
-botliq:{tag:(LIQ_LIVE?'New':'Launching soon')+' · MT5 algo',title:'Elite Liquidity Bot',bundle:1,link:LIQ_LIVE?BUY:'https://t.me/rushitradess',cta:LIQ_LIVE?'Get access today':'Get notified on Telegram',
- sum:'A liquidity-concept bot, built for gold first and also usable on Bitcoin. It takes only about 2 to 3 trades a day, each with a tight stop loss and a defined take profit, and its lot size grows with your account balance automatically.',
- facts:[['Markets','Gold (XAUUSD) first, also BTC'],['Platform','MetaTrader 5'],['Trades per day','About 2 to 3'],['Prop firms','Yes']],
- gets:['Trades on a liquidity concept, built and tuned for gold (XAUUSD) first','Can also run on Bitcoin (BTC)','Every trade has a tight stop loss and a defined take profit','Compounding: lot size grows with your account balance automatically','Low frequency: about 2 to 3 trades a day'],
- steps:['Install it on MT5 and choose gold or BTC','The bot waits for its liquidity setup and places each trade with SL and TP','Run it on a VPS and review the day’s 2 to 3 trades'],
- best:'Traders who want a low-frequency, defined-risk algo for gold, with the option to run it on Bitcoin and let lot size compound with the account.',
- note:'Compounding increases position size as the account grows, which also increases the size of losses. '+DISC+'. Crypto markets trade around the clock and can move sharply. Check that your prop firm allows expert advisors.'},
-botalpha:{tag:'Flagship · MT5 algo',title:'Elite Alpha Bot',bundle:1,
- sum:'The flagship bot, built on the logic of the Elite Alpha Indicator. It trades session liquidity and takes only about 1 to 2 trades a day, each with a strict stop loss and target.',
- facts:[['Market','Gold (XAUUSD) only'],['Platform','MetaTrader 5'],['Trades per day','About 1 to 2'],['Prop firms','Yes']],
- gets:['You set your risk percentage and capital sizing, and the bot sizes each trade from it','Places limit orders in advance, never market orders','See your entry, target and stop loss on the MT5 chart or order window before price gets there','Defined entry criteria and risk rules, not rapid-fire grid trading'],
- steps:['Install it on MT5 and set your risk percentage and capital size','The bot places limit orders in advance, and you can see the entry, target and stop','Run it on a VPS and review the day’s 1 to 2 trades'],
- best:'Traders who want a defined-risk, low-frequency gold algo they can see and understand before each trade.',
- note:DISC+'. Check that your prop firm allows expert advisors.'},
-botgrid:{tag:'Major bot · MT5 algo',title:'Elite Grid Bot',bundle:1,
- sum:'The major bot of the range. It first identifies the market direction, then trades only that way, averaging with calculated lots if price stretches against it.',
- facts:[['Market','Gold (XAUUSD) only'],['Platform','MetaTrader 5'],['Style','One-direction averaging'],['Prop firms','Yes']],
- gets:['Identifies the bias first, then places trades in that direction only','Averages one way, not on both sides','Starts with a smaller lot, then averages with proper calculated lots as price stretches in reverse','Runs on MetaTrader 5, gold only'],
- steps:['Install it on MT5 and set it up','The bot reads the bias and opens a small first trade','If price stretches against it, it averages with calculated lots in the same direction'],
- best:'Experienced traders who understand averaging strategies and the floating drawdowns that come with them.',
- note:'Grid strategies can hold larger floating losses when price moves against them. '+DISC+' with any grid algo.'},
-botnano:{tag:'MT5 algo',title:'Elite Nano Grid Bot',bundle:1,
- sum:'The same strategy and logic as the Elite Grid Bot, with lower lots and a lighter grid.',
- facts:[['Market','Gold (XAUUSD) only'],['Platform','MetaTrader 5'],['Style','One-direction averaging'],['Prop firms','Yes']],
- gets:['Identifies the bias first, then places trades in that direction only','Averages on the reverse stretch, in the same direction','Lower lots and a lighter grid than the Elite Grid Bot','Runs on MetaTrader 5, gold only'],
- steps:['Install it on MT5 and set it up','The bot reads the bias and opens a small first trade','If price stretches against it, it averages in the same direction'],
- best:'Traders who want the Elite Grid logic with lighter sizing.',
- note:DISC+' with any grid algo.'},
-bothft:{tag:'MT5 algo · High risk',title:'Elite HFT Grid Bot',bundle:1,
- sum:'A high-frequency grid bot for experienced traders. It opens on a very small timeframe, averages aggressively and keeps its target price much closer.',
- facts:[['Market','Gold (XAUUSD) only'],['Style','High-frequency grid'],['Risk','Very high'],['Prop firms','No']],
- gets:['Opens on a very small timeframe','Averages trades aggressively and keeps the target price close','Uses higher lot sizes: higher reward potential, higher risk','Optional: many traders run it only for selected periods','Results are posted on my other platforms'],
- steps:['Install it on MT5 and use a fast VPS','Run it for a selected period rather than all the time','Watch it closely and keep your risk in check'],
- best:'Experienced traders who accept higher risk for higher reward and can monitor it.',
- note:'With higher reward comes higher risk. It is not meant for prop firm accounts. '+DISC+'.'}
-};
-if(LIQ_LIVE)document.getElementById('liqpill').textContent='New';
-const dlg=document.getElementById('pd'),pdb=document.getElementById('pd-body');
-const ARW='<span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>';
-function openPD(k){
-  const p=PD[k]; if(!p) return;
-  pdb.innerHTML='<button class="pd-x" type="button" aria-label="Close">&times;</button>'
-   +'<span class="pd-tag">'+p.tag+'</span><h3 id="pd-title">'+p.title+'</h3><p class="sum">'+p.sum+'</p>'
-   +'<div class="kf">'+p.facts.map(f=>'<div><small>'+f[0]+'</small><b>'+f[1]+'</b></div>').join('')+'</div>'
-   +'<h4>What you get</h4><ul class="ck">'+p.gets.map(x=>'<li>'+x+'</li>').join('')+'</ul>'
-   +'<h4>How it works</h4><div class="steps">'+p.steps.map(x=>'<div>'+x+'</div>').join('')+'</div>'
-   +'<h4>Best for</h4><p class="best">'+p.best+'</p>'
-   +'<div class="good"><b>Good to know:</b> '+p.note+'</div>'
-   +'<div class="pd-cta"><a class="btn" href="'+(p.link||BUY)+'" target="_blank" rel="noopener">'+(p.cta||'Get access today')+' '+ARW+'</a>'
-   +'<a class="btn ghost" href="https://t.me/rushitradess" target="_blank" rel="noopener">Ask a question</a></div>'
-   +(p.bundle?'<p class="inc">Included in the all-in-one bundle with every indicator and algo.</p>':'');
-  pdb.scrollTop=0; dlg.showModal(); document.body.classList.add('lock');
-}
-document.addEventListener('click',e=>{
-  const c=e.target.closest('[data-p]'); if(c){openPD(c.dataset.p);return}
-  if(e.target.closest('.pd-x')||e.target===dlg) dlg.close();
-});
-document.addEventListener('keydown',e=>{
-  if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('[data-p]')){e.preventDefault();openPD(e.target.dataset.p)}
-});
-dlg.addEventListener('close',()=>document.body.classList.remove('lock'));
-</script>
+<script src="chart2d.js"></script>
+<script src="lenis.min.js"></script>
+<script src="main.js"></script>
+<script src="calc.js"></script>
 </body>
 </html>

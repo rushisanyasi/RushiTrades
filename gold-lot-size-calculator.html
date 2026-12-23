@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gold lot size calculator (XAUUSD), free | Rushi Trades</title>
+<meta name="description" content="Free XAUUSD lot size calculator. Enter your balance, risk % and stop loss distance to get the exact gold lot size, and see what a losing streak does.">
+<link rel="canonical" href="https://rushitrades.com/gold-lot-size-calculator.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0B0B0C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rushi Trades">
+<meta property="og:title" content="Gold lot size calculator (XAUUSD), free | Rushi Trades">
+<meta property="og:description" content="Free XAUUSD lot size calculator. Enter your balance, risk % and stop loss distance to get the exact gold lot size, and see what a losing streak does.">
+<meta property="og:url" content="https://rushitrades.com/gold-lot-size-calculator.html">
+<meta property="og:image" content="https://rushitrades.com/og-image.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Gold (XAUUSD) lot size calculator", "url": "https://rushitrades.com/gold-lot-size-calculator.html", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}}</script>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="nav" class="scrolled"><div class="wrap"><a class="brand" href="./">Rushi Trades<i>.</i></a>
+  <div class="links"><a href="./#free-algo">Free algo</a><a href="./#tools">Tools</a><a href="./#reviews">Reviews</a><a href="./#faq">FAQ</a></div>
+  <div class="navr"><a class="btn plain" style="--h:42px;padding:0 18px" href="https://forms.gle/aYCPpiXSLwxcCtxc7" target="_blank" rel="noopener">Get the free algo</a></div></div></nav>
+<main style="padding-top:72px"><section style="padding:clamp(56px,8vw,110px) 0 40px;overflow:visible"><div class="wrap"><div class="shead"><h1 style="font-size:clamp(44px,7vw,100px)">Gold lot size <em class="s">calculator.</em></h1><p>For XAUUSD. Set your risk first, and the lot size follows. Nothing you type leaves your device.</p></div><div class="calcgrid">
+  <p class="lots"><span id="c-lots">0.02</span><small>lots</small></p>
+  <p class="says" id="c-says" aria-live="polite">If your stop is hit, you lose about $10.00, or 1.00% of your account.</p>
+  <div class="fields">
+    <div class="field"><label for="c-bal">Account balance</label><div class="money">$<input id="c-bal" type="number" inputmode="decimal" min="0" step="any" value="1000"></div></div>
+    <div class="field"><div class="rlab"><label for="c-risk">Risk on this trade</label><output id="c-riskv" for="c-risk">1%</output></div><input id="c-risk" type="range" min="0.25" max="10" step="0.25" value="1"><small>Keep it between 1 and 3% per trade.</small></div>
+    <div class="field"><label for="c-stop">Stop loss distance, in gold price</label><div class="money">$<input id="c-stop" type="number" inputmode="decimal" min="0" step="any" value="5"></div><small>Buying at 4,000 with a stop at 3,995 is a $5 distance.</small></div>
+    <details id="c-adv"><summary>My broker’s contract size is different</summary><div class="field"><label for="c-oz">Ounces per lot</label><div class="money"><input id="c-oz" type="number" inputmode="decimal" min="0" step="any" value="100"></div><small>100 on standard accounts. Check yours in MT5 under the symbol’s specification.</small></div></details>
+  </div>
+  <div class="streak" id="c-streak"><h3>If you lose 10 in a row at this risk</h3><div class="bars" id="c-bars" aria-hidden="true"></div><div class="barl"><span>Today</span><span id="c-left"></span></div></div>
+</div></div></section>
+<div class="wrap"><div class="doc" style="padding-top:60px"><h2>How do I calculate lot size for gold?</h2><p>Lot size = (balance × risk %) ÷ (stop distance in dollars × ounces per lot). With $1,000, 1% risk and a $5 stop on a standard 100-ounce contract: $10 ÷ $500 = 0.02 lots.</p><h2>How much is a $1 move in gold worth?</h2><p>On a standard contract of 100 ounces, 1.00 lot gains or loses $100 for every $1 gold moves. 0.10 lots is $10, and 0.01 lots is $1.</p><h2>Why does it round down?</h2><p>Rounding up would risk more than you chose. Rounding down to the nearest 0.01 keeps the loss at or under your limit, before spread and slippage.</p><h2>What if it says 0.00?</h2><p>Your stop is too wide for your account at that risk. Skip the trade, or wait for a setup with a tighter stop. Do not just raise the risk.</p><p style="margin-top:34px">Spread, slippage and gaps can make a real loss bigger than planned. This is an educational tool, not financial advice.</p><p style="display:flex;flex-wrap:wrap;gap:10px;margin-top:28px"><a class="btn plain" href="./#tools">See indicators that mark the stop</a><a class="btn ghost" href="./#free-algo">See the free algo</a></p></div></div></main>
+<footer><div class="wrap"><div class="foot" style="margin:0"><a class="brand" href="./">Rushi Trades<i>.</i></a><div class="flinks"><a href="./">Home</a><a href="https://t.me/rushitradess" target="_blank" rel="noopener">Telegram</a><a href="./gold-lot-size-calculator.html">Lot calculator</a><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a></div></div></div></footer>
+<script src="calc.js"></script>
+</body>
+</html>
