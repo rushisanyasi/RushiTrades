@@ -1,4 +1,4 @@
-/* Rushi Trades. Page behaviour: film, entrances, sessions, reviews, FAQ tabs, tool details. */
+/* Rushi Trades. Page behaviour: films, entrances, sessions, reviews, FAQ tabs, tool details. */
 const $ = id => document.getElementById(id), RM = matchMedia('(prefers-reduced-motion: reduce)').matches, root = document.documentElement;
 const FINE = matchMedia('(hover:hover) and (pointer:fine)').matches;
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
@@ -25,29 +25,28 @@ document.querySelectorAll('.row .n path,.row .n rect').forEach(e => e.setAttribu
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting || e.boundingClientRect.top < 0) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .12, rootMargin: '0px 0px -7% 0px'});
 document.querySelectorAll('.rv').forEach(el => { const sib = [...el.parentElement.children].filter(c => c.classList.contains('rv')); el.style.transitionDelay = Math.min(sib.indexOf(el), 5) * 80 + 'ms'; io.observe(el); });
 
-/* ---------- film ---------- */
+/* ---------- the 2:47 am film ---------- */
 const film = $('film');
 {
-  const cv = $('gl'), hero = $('top'), copy = hero.querySelector('.hcopy'), sess = hero.querySelector('.session'), note = hero.querySelector('.chartnote');
-  const beats = [...hero.querySelectorAll('.beat')].map(b => ({b, r: b.dataset.r.split(',').map(Number)}));
-  let api = null, was = -1;
+  const cv = film.querySelector('canvas'), stage = $('top'), cue = $('cue'), skip = $('skip'), note = $('note'), ez = x => 1 - (1 - x) ** 4; let api = null, was = -1;
+  const T = [...film.querySelectorAll('.t')].map(e => { const l = e.classList.contains('list'); return {e, r: e.dataset.r.split(',').map(Number), L: l && [...e.querySelectorAll('span')], h: e.firstElementChild.firstElementChild, x: l ? [] : [...e.children].slice(1)}; });
+  const flat = () => film.classList.add('flat');
+  const mv = (q, k, o) => { q.style.transform = `translate3d(0,${(1 - ez(k)) * 118 - o * o * 118}%,0)`; };
   const paint = () => {
-    if (!api) return;
-    const span = film.offsetHeight - innerHeight, y = -film.getBoundingClientRect().top, p = clamp(y / (span * .97));
-    api.active(y < film.offsetHeight + 40); if (p === was) return; was = p; api.set(p);
-    const h = 1 - clamp(p / .1); copy.style.opacity = h; copy.style.transform = `translate3d(0,${(1 - h) * -60}px,0)`; copy.style.visibility = h ? 'visible' : 'hidden';
-    sess.style.visibility = h ? '' : 'hidden'; hero.style.setProperty('--h', Math.max(h, innerWidth < 700 ? .85 : .6)); hero.style.setProperty('--p', p);
-    film.classList.toggle('mid', p > .1 && p < .97);
-    beats.forEach(({b, r: [a, z]}) => { const i = clamp((p - a) / .05), o = z >= 1 ? 1 : 1 - clamp((p - z + .04) / .04), k = Math.min(i, o); b.style.visibility = k ? 'visible' : 'hidden'; b.style.opacity = k; b.firstElementChild.style.transform = `translate3d(0,${(1 - i) * 50 - (1 - o) * 50}px,0) skewX(${(1 - i) * -8}deg)`; b.firstElementChild.style.filter = k < 1 ? `blur(${(1 - k) * 12}px)` : 'none'; });
+    if (film.classList.contains('flat')) return; const b = film.getBoundingClientRect(), p = clamp(-b.top / ((b.height - innerHeight) * .985)); if (api) { api.active(b.bottom > 0); api.set(p); } if (p === was) return; was = p; let s = 0;
+    cue.style.display = p > .03 ? 'none' : ''; skip.style.display = p > .03 && p < .9 ? '' : 'none'; note.style.opacity = 1 - clamp((p - .9) / .02);
+    T.forEach(({e, r: [a, z], h, x, L}) => { const i = a < 0 ? 1 : clamp((p - a) / (L ? .085 : .022)), o = z > 1 ? 0 : clamp((p - z + .018) / .018), on = i > 0 && o < 1; e.style.visibility = on ? 'visible' : 'hidden'; if (!on) return; if (L) L.forEach((q, n) => mv(q, clamp(i * 4 - n), o)); else { mv(h, i, o); x.forEach((q, n) => { const w = clamp(i * 1.7 - .5 - n * .12) * (1 - clamp(o * 1.8)); q.style.opacity = w; q.style.transform = `translate3d(0,${(1 - w) * 14}px,0)`; }); } s = Math.max(s, Math.min(1, i * 2) * (1 - o)); });
+    stage.style.setProperty('--s', Math.max(.35, s));
   };
-  const flat = () => { film.classList.add('flat'); };
-  const gl = () => { try { const c = document.createElement('canvas'); return !!c.getContext('webgl2'); } catch (e) { return false; } };
+  const gl = () => { try { return !!document.createElement('canvas').getContext('webgl2'); } catch (e) { return false; } };
   if (RM || !gl()) flat();
-  else new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'hero3d.js'; s.onload = () => window.Hero3D ? ok(window.Hero3D) : no(); s.onerror = no; document.head.append(s); }).then(m => {
-    api = m.mount(cv, {labels: {tp: $('l-tp'), en: $('l-en'), sl: $('l-sl')}});
-    cv.classList.add('on'); film.classList.add('on3d'); paint(); window.__film = api;
-    addEventListener('scroll', paint, {passive: true}); addEventListener('resize', () => { was = -1; paint(); });
-  }).catch(flat);
+  else {
+    addEventListener('scroll', paint, {passive: true}); addEventListener('resize', () => { was = -1; paint(); }); paint();
+    const load = f => new Promise((ok, no) => { const s = document.createElement('script'); s.src = f; s.onload = ok; s.onerror = no; document.head.append(s); });
+    /* the phone carries lettering, so wait for the fonts, but not for long */
+    const fonts = Promise.race([Promise.all(['300 100px', '400 30px', '500 30px', '600 30px'].map(w => document.fonts.load(w + ' "Inter Tight"', '2:47 ₹'))), new Promise(r => setTimeout(r, 2000))]).catch(() => {});
+    Promise.all([load('night.js'), load('bed.js'), fonts]).then(() => Night.mount(cv, '', true)).then(a => { api = window.__api = a; cv.classList.add('on'); was = -1; paint(); }).catch(e => { console.warn(e); flat(); });
+  }
 }
 
 /* ---------- things that follow the scroll ---------- */
@@ -96,7 +95,7 @@ if (FINE && !RM) {
 /* ---------- nav, phone dock, Telegram button ---------- */
 {
   const nav = $('nav'), fab = $('fab'), dock = $('dock'), burger = $('burger'), mm = $('mmenu');
-  const scr = () => { nav.classList.toggle('scrolled', scrollY > 20 && (!film || film.getBoundingClientRect().bottom < 90)); fab.classList.toggle('show', scrollY > innerHeight * .6); dock.classList.toggle('show', scrollY > innerHeight * .4); dock.inert = scrollY <= innerHeight * .4; };
+  const scr = () => { nav.classList.toggle('scrolled', scrollY > 20 && (!film || film.getBoundingClientRect().bottom < innerHeight - 40)); const past = film.getBoundingClientRect().bottom < innerHeight * .9; fab.classList.toggle('show', past); dock.classList.toggle('show', past); dock.inert = !past; };
   addEventListener('scroll', scr, {passive: true}); scr();
   const set = o => { nav.classList.toggle('open', o); mm.inert = !o; burger.setAttribute('aria-expanded', o); burger.setAttribute('aria-label', o ? 'Close menu' : 'Open menu'); lock(o); };
   const isOpen = () => nav.classList.contains('open'), close = () => { set(false); if (history.state && history.state.menu) history.back(); };
